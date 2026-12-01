@@ -256,15 +256,15 @@
       "date": "Yesterday",
       "categories": {
 
-        "1 Draw": [ { "country": "spain", "teamA": " Nassaji Maz ", "teamB": " Aluminium Arak ", "prediction": " Draw ", "score": " 0-0 ", "odds": " 3.50 ", "result": "WON" } ],
+        "1 Draw": [ { "country": "spain", "teamA": " Casa Pia ", "teamB": " Braga ", "prediction": " Draw ", "score": " 0-0 ", "odds": " 3.50 ", "result": "WON" } ],
         "2 Draws": [ 
-            { "country": "italy", "teamA": " Mombasa United Fc ", "teamB": "  Ulinzi Stars  ", "prediction": " Draw ", "score": " 1-1 ", "odds": " 3.50 ", "result": "WON" },
-            { "country": "france", "teamA": " Tenerife ", "teamB": " Mallorca ", "prediction": " DRAW ", "score": " 0-0 ", "odds": " 3.30 ", "result": "WON" }
+            { "country": "italy", "teamA": " Espanyol ", "teamB": "  Getafe  ", "prediction": " Draw ", "score": " 1-1 ", "odds": " 3.50 ", "result": "WON" },
+            { "country": "france", "teamA": " Arsenal Tula ", "teamB": " Sochi ", "prediction": " DRAW ", "score": " 0-0 ", "odds": " 3.30 ", "result": "WON" }
         ],
         
         "Silver Plan": [ 
-          { "country": "england", "teamA": " Wolves ", "teamB": " Charlton ", "prediction": " OVER 2.5 ", "score": " 2-1 ", "odds": "1.65 ", "result": "WON" },
-          { "country": "germany", "teamA": " Sevilla ", "teamB": " Betis ", "prediction": " GG ", "score": " 1-1 ", "odds": " 1.80 ", "result": "WON" }
+          { "country": "england", "teamA": " Gol Gohar ", "teamB": " Fajr Sepasi ", "prediction": " GG ", "score": " 1-1 ", "odds": "1.75 ", "result": "WON" },
+          { "country": "germany", "teamA": " Mathare utd ", "teamB": " Gor Mahia ", "prediction": " OVER 2.5 ", "score": " 1-3 ", "odds": " 1.98 ", "result": "WON" }
         ],
         
 
