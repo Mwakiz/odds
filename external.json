@@ -228,16 +228,16 @@
     [ { "teamA": " Bournemouth  ", "teamB": "  Brighton ", "tip": " 1 ", "odds": " 2.55 " }, 
       { "teamA": "Como ", "teamB": "   Cremonese ", "tip": " 1 ", "odds": " 1.25 " },
       { "teamA": " Barcelona ", "teamB": " Atletico Madrid ", "tip": " 1 ", "odds": " 1.55 " },
-      { "teamA": " Hull City ", "teamB": "  Nottm Forest  ", "tip": " OVER 1.5 ", "odds": "1.35" } ],
+      { "teamA": " Hull City ", "teamB": "  Nottm Forest ", "tip": " OVER 1.5 ", "odds": "1.35" } ],
     
     "vip1000": 
-    [ { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " 2 ", "odds": " 2.55 " }, 
-      { "teamA": " COMING UP ", "teamB": "  COMING UP   ", "tip": " OVER 2.5 ", "odds": " 1.58 " }, 
-      { "teamA": " COMING UP ", "teamB": "  COMING UP ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
-      { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " OVER 2.5 ", "odds": " 1.58 " }, 
-      { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " 2 ", "odds": " 2.35 " },
-      { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
-      { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " OVER 2.5 ", "odds": "1.65" } ],
+    [ { "teamA": " Kaiserslautern  ", "teamB": " Freiburg ", "tip": " 2 ", "odds": " 1.75 " }, 
+      { "teamA": " Man City  ", "teamB": " Leeds ", "tip": " 1 ", "odds": " 1.78 " }, 
+      { "teamA": " Brentford  ", "teamB": "  Arsenal ", "tip": " 2 ", "odds": " 2.15 " }, 
+      { "teamA": " Bournemouth  ", "teamB": " Brighton ", "tip": " 1 ", "odds": " 2.48 " }, 
+      { "teamA": " Barcelona ", "teamB": " Atletico Madrid ", "tip": " OVER 3.5 ", "odds": " 1.85 " },
+      { "teamA": " Bochum  ", "teamB": " Augsburg ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
+      { "teamA": " Sabadell Fc ", "teamB": " Sporting Gijon ", "tip": " DRAW ", "odds": " 3.65 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,1,2,2,1,X,2,1,1,2,1,1,2 "] },
