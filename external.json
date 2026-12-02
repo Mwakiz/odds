@@ -163,10 +163,10 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " England ",
-    "time": " Today 22:00 EAT ",
-    "teamA": " Leyton Orient ",
-    "teamB": " Peterborough ",
+    "league": " Germany ",
+    "time": " Today 8:00 EAT ",
+    "teamA": " Kaiserslautern ",
+    "teamB": " Freiburg ",
     "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
   
@@ -205,39 +205,39 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " National Bank Egypt ", "teamB": " Smouha Sc ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Fk Macva Sabac  ", "teamB": " Fk Novi Pazar ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Mes Rafsanjan Fc ", "teamB": " Fc Fard Alborz  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Fc Dila Gori ", "teamB": " Samgurali Tskaltubo  ", "tip": "Draw", "odds": "3.20" } ],
+    [ { "teamA": " Konkola Blades ", "teamB": " Fc Muza  ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Bucaramanga  ", "teamB": " Millonarios  ", "tip": "Draw", "odds": "3.20" } ],
     
     "odds2": 
-    [ { "teamA": " Inter Milan  ", "teamB": " Genoa ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Leyton Orient  ", "teamB": " Peterborough ", "tip": " OVER 2.5 ", "odds": " 1.65" } ],
+    [ { "teamA": " Man City ", "teamB": " Leeds ", "tip": " 1 ", "odds": " 1.75 " }, 
+      { "teamA": " Kaiserslautern  ", "teamB": " Freiburg ", "tip": " OVER 2.5 ", "odds": " 1.65" } ],
     
     "odds3": 
-    [ { "teamA": " Karabuk Idmanyurdu ", "teamB": "  Konyaspor ", "tip": " 2 ", "odds": " 2.35 " },  
-      { "teamA": " Kuwait  ", "teamB": " Al Salmiyah ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
+    [ { "teamA": " Brentford ", "teamB": "  Arsenal ", "tip": " 2 ", "odds": " 2.15 " },  
+      { "teamA": " Apollon Limassol  ", "teamB": " Aradippou ", "tip": " 1 ", "odds": " 1.55 " } ],
     
     "odds4": 
-    [ { "teamA": " Fk Skopje ", "teamB": "  Kf Shkendija Haracine ", "tip": " 2 ", "odds": " 2.55 " }, 
-      { "teamA": " Go Ahead Eagles  ", "teamB": " Top Oss  ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
-      { "teamA": " Bruhl St Gallen  ", "teamB": " Aarau ", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
+    [ { "teamA": " COMING UP ", "teamB": "  COMING UP ", "tip": " OVER 1.5 ", "odds": " 1.35 " }, 
+      { "teamA": " COMING UP ", "teamB": "  COMING UP  ", "tip": " 2 ", "odds": " 2.45 " }, 
+      { "teamA": " COMING UP  ", "teamB": " COMING UP ", "tip": " OVER 3.5 ", "odds": " 1.85 " } ],
     
     "odds5": 
-    [ { "teamA": " Coventry City ", "teamB": "  Ipswich ", "tip": " 1 ", "odds": " 2.55 " }, 
-      { "teamA": " Holstein Kiel ", "teamB": "   Fc Cologne  ", "tip": " OVER 2.5 ", "odds": " 1.65 " },
-      { "teamA": " Al-tai ", "teamB": " Al-jabalain ", "tip": " 2 ", "odds": " 1.55 " },
-      { "teamA": " Bayern Munich ", "teamB": "  Hertha  ", "tip": " HT1  OVER 1.5 ", "odds": "1.98" } ],
+    [ { "teamA": " COMING UP ", "teamB": "  COMING UP ", "tip": " 1 ", "odds": " 2.55 " }, 
+      { "teamA": " COMING UP ", "teamB": "   COMING UP ", "tip": " OVER 2.5 ", "odds": " 1.65 " },
+      { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " 2 ", "odds": " 1.55 " },
+      { "teamA": " COMING UP ", "teamB": "  COMING UP  ", "tip": " HT1  OVER 1.5 ", "odds": "1.98" } ],
     
     "vip1000": 
-    [ { "teamA": " Karabuk Idmanyurdu Spor ", "teamB": " Konyaspor ", "tip": " 2 ", "odds": " 2.55 " }, 
-      { "teamA": " Kuwait Sc ", "teamB": "  Al Salmiyah   ", "tip": " OVER 2.5 ", "odds": " 1.58 " }, 
-      { "teamA": " Leyton Orient  ", "teamB": "  Peterborough ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
-      { "teamA": " Inter Milan ", "teamB": " Genoa ", "tip": " OVER 2.5 ", "odds": " 1.58 " }, 
-      { "teamA": " Fk Skopje ", "teamB": " Kf Shkendija Haracine ", "tip": " 2 ", "odds": " 2.35 " },
-      { "teamA": " Go Ahead Eagles ", "teamB": " Top Oss ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
-      { "teamA": " Bruhl St Gallen ", "teamB": "   Fc Aarau ", "tip": " OVER 2.5 ", "odds": "1.65" } ],
+    [ { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " 2 ", "odds": " 2.55 " }, 
+      { "teamA": " COMING UP ", "teamB": "  COMING UP   ", "tip": " OVER 2.5 ", "odds": " 1.58 " }, 
+      { "teamA": " COMING UP ", "teamB": "  COMING UP ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
+      { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " OVER 2.5 ", "odds": " 1.58 " }, 
+      { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " 2 ", "odds": " 2.35 " },
+      { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
+      { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " OVER 2.5 ", "odds": "1.65" } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,1,2,2,1,X,2,1,1,2,1,1,2 "] },
@@ -256,10 +256,10 @@
       "date": "Yesterday",
       "categories": {
 
-        "1 Draw": [ { "country": "spain", "teamA": " Casa Pia ", "teamB": " Braga ", "prediction": " Draw ", "score": " 0-0 ", "odds": " 3.50 ", "result": "WON" } ],
+        "1 Draw": [ { "country": "spain", "teamA": " Mes Rafsanjan Fc ", "teamB": " Fc Fard Alborz ", "prediction": " Draw ", "score": " 3-3 ", "odds": " 3.50 ", "result": "WON" } ],
         "2 Draws": [ 
-            { "country": "italy", "teamA": " Espanyol ", "teamB": "  Getafe  ", "prediction": " Draw ", "score": " 1-1 ", "odds": " 3.50 ", "result": "WON" },
-            { "country": "france", "teamA": " Arsenal Tula ", "teamB": " Sochi ", "prediction": " DRAW ", "score": " 0-0 ", "odds": " 3.30 ", "result": "WON" }
+            { "country": "italy", "teamA": " National Bank Egypt ", "teamB": "  Smouha Sc  ", "prediction": " Draw ", "score": " 1-1 ", "odds": " 3.50 ", "result": "WON" },
+            { "country": "france", "teamA": " Al Jandal ", "teamB": " Jeddah club ", "prediction": " DRAW ", "score": " 0-0 ", "odds": " 3.30 ", "result": "WON" }
         ],
         
         "Silver Plan": [ 
