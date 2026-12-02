@@ -208,7 +208,7 @@
     "draw1": [ { "teamA": " Zed Fc  ", "teamB": " Wadi Degla Sc ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Konkola Blades ", "teamB": " Fc Muza  ", "tip": "Draw", "odds": "3.50" }, 
+    [ { "teamA": " Zed Fc ", "teamB": " Wadi Degla Sc  ", "tip": "Draw", "odds": "3.50" }, 
       { "teamA": " Bucaramanga  ", "teamB": " Millonarios  ", "tip": "Draw", "odds": "3.20" } ],
     
     "odds2": 
