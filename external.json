@@ -225,10 +225,10 @@
       { "teamA": " Bochum  ", "teamB": " Augsburg ", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
     
     "odds5": 
-    [ { "teamA": " COMING UP ", "teamB": "  COMING UP ", "tip": " 1 ", "odds": " 2.55 " }, 
-      { "teamA": " COMING UP ", "teamB": "   COMING UP ", "tip": " OVER 2.5 ", "odds": " 1.65 " },
-      { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " 2 ", "odds": " 1.55 " },
-      { "teamA": " COMING UP ", "teamB": "  COMING UP  ", "tip": " HT1  OVER 1.5 ", "odds": "1.98" } ],
+    [ { "teamA": " Bournemouth  ", "teamB": "  Brighton ", "tip": " 1 ", "odds": " 2.55 " }, 
+      { "teamA": "Como ", "teamB": "   Cremonese ", "tip": " 1 ", "odds": " 1.25 " },
+      { "teamA": " Barcelona ", "teamB": " Atletico Madrid ", "tip": " 1 ", "odds": " 1.55 " },
+      { "teamA": " Hull City ", "teamB": "  Nottm Forest  ", "tip": " OVER 1.5 ", "odds": "1.35" } ],
     
     "vip1000": 
     [ { "teamA": " COMING UP ", "teamB": " COMING UP ", "tip": " 2 ", "odds": " 2.55 " }, 
