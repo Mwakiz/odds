@@ -231,13 +231,13 @@
       { "teamA": " COMING UP... ", "teamB": "  COMING UP... ", "tip": " OVER 1.5 ", "odds": "1.35" } ],
     
     "vip1000": 
-    [ { "teamA": " COMING UP...  ", "teamB": " COMING UP... ", "tip": " 2 ", "odds": " 1.75 " }, 
-      { "teamA": " COMING UP... ", "teamB": " COMING UP... ", "tip": " 1 ", "odds": " 1.78 " }, 
-      { "teamA": " COMING UP...  ", "teamB": "  COMING UP... ", "tip": " 2 ", "odds": " 2.15 " }, 
-      { "teamA": " COMING UP...  ", "teamB": " COMING UP... ", "tip": " 1 ", "odds": " 2.48 " }, 
-      { "teamA": " COMING UP... ", "teamB": " COMING UP... ", "tip": " OVER 3.5 ", "odds": " 1.85 " },
-      { "teamA": " COMING UP...  ", "teamB": " COMING UP... ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
-      { "teamA": " COMING UP... ", "teamB": " COMING UP... ", "tip": " DRAW ", "odds": " 3.65 " } ],
+    [ { "teamA": " Tottenham  ", "teamB": " Fulham ", "tip": " 1 ", "odds": " 1.95 " }, 
+      { "teamA": " Al Hilal Sfc ", "teamB": " Al Draih ", "tip": " OVER 3.5 ", "odds": " 1.90 " }, 
+      { "teamA": " Cd Atletico Paso   ", "teamB": "  Sevilla ", "tip": " HT1 - OVER1.5 ", "odds": " 2.25 " }, 
+      { "teamA": " Varbergs Bois   ", "teamB": " Orgryte ", "tip": " 1 ", "odds": " 2.55 " }, 
+      { "teamA": " Kahrabaa Ismailia ", "teamB": " Haras El Hodood ", "tip": " DRAW ", "odds": " 3.25 " },
+      { "teamA": " Neuchatel Xamax ", "teamB": " Servette Geneva  ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
+      { "teamA": " Ankaragucu ", "teamB": " Genclerbirligi ", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,1,2,2,1,X,2,1,1,2,1,1,2 "] },
