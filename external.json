@@ -232,14 +232,13 @@
       { "teamA": " Zenit Saint Petersburg  ", "teamB": "  Baltika Kaliningrad ", "tip": " 1 ", "odds": "1.60" } ],
     
     "vip1000": 
-    [ { "teamA": " Toulouse  ", "teamB": " Psg ", "tip": " HT1 - OVER1.5 ", "odds": " 2.25 " }, 
-      { "teamA": " Limavady Utd ", "teamB": " Coleraine Fc ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Rkc Waalwijk   ", "teamB": "  Jong Az Alkmaar ", "tip": " 1 ", "odds": " 1.79 " }, 
-      { "teamA": " Stade Nyonnais   ", "teamB": " Kriens ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Scr Altach  ", "teamB": " Fc Salzburg ", "tip": " 2 ", "odds": " 1.80 " },
-      { "teamA": " Kolding If ", "teamB": " Esbjerg Fb  ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Bologna ", "teamB": " As Roma  ", "tip": " OVER 2.5 ", "odds": " 1.90 " }, 
-      { "teamA": " Al-ahli Saudi  ", "teamB": " Al-faisaly Fc ", "tip": " OVER 2.5 ", "odds": " 1.45 " } ],
+    [ { "teamA": " Brentford   ", "teamB": " Man City ", "tip": " 2 ", "odds": " 2.25 " }, 
+      { "teamA": " Fc Zurich ", "teamB": " Fc Lugano ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Braga  ", "teamB": "  Fc Arouca  ", "tip": " OVER 1.5 ", "odds": " 1.39 " }, 
+       { "teamA": " Amed Sportif Faaliyetler  ", "teamB": "  Alanyaspor ", "tip": " OVER 2.5 ", "odds": " 1.90 " }, 
+       { "teamA": " Willem Ii Tilburg  ", "teamB": "  Feyenoord  ", "tip": " OVER 2.5 ", "odds": " 1.47 " }, 
+      { "teamA": " Fc Zurich   ", "teamB": "  Fc Lugano ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Eintracht Fr   ", "teamB": " Werder Bremen ", "tip": " OVER 2.5 ", "odds": " 1.45 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,1,2,2,1,X,2,1,1,2,1,1,2 "] },
