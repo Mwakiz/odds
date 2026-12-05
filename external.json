@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Zob Ahan Isfahan Fc ", "teamB": " Esteghlal  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Kcb  ", "teamB": " Mara Sugar Fc  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Af Elbasani ", "teamB": " Kf Tirana   ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Jerash Club ", "teamB": " Amman Fc ", "tip": "Draw", "odds": "3.20" } ],
+    [ { "teamA": " Kcb  ", "teamB": " Mara Sugar Fc ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Bac Ninh ", "teamB": " Hong Linh Ha Tinh Fc  ", "tip": "Draw", "odds": "3.20" } ],
     
     "odds2": 
     [ { "teamA": " Bologna ", "teamB": " As Roma  ", "tip": " OVER 2.5 ", "odds": " 1.95 " }, 
