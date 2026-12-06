@@ -217,7 +217,7 @@
     
     "odds3": 
     [ { "teamA": " Troyes ", "teamB": "  Lyon ", "tip": " 2 ", "odds": " 2.20 " },  
-      { "teamA": " Fc Midtjylland  ", "teamB": " Silkeborg If  ", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
+      { "teamA": "  Midtjylland  ", "teamB": " Silkeborg If  ", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
     
     "odds4": 
     [ { "teamA": " Elversberg    ", "teamB": "  Stuttgart  ", "tip": " 2 ", "odds": " 1.95 " }, 
@@ -231,13 +231,16 @@
       { "teamA": " Fk Vojvodina Novi Sad  ", "teamB": " CFk Novi Pazar ", "tip": " 1 ", "odds": "1.50" } ],
     
     "vip1000": 
-    [ { "teamA": " COMING UP...   ", "teamB": " COMING UP... ", "tip": " 2 ", "odds": " 2.25 " }, 
-      { "teamA": " COMING UP... ", "teamB": " COMING UP... ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " COMING UP...  ", "teamB": "  COMING UP...  ", "tip": " OVER 1.5 ", "odds": " 1.39 " }, 
-       { "teamA": " COMING UP...  ", "teamB": "  COMING UP... ", "tip": " OVER 2.5 ", "odds": " 1.90 " }, 
-       { "teamA": " COMING UP...  ", "teamB": "  COMING UP...  ", "tip": " OVER 2.5 ", "odds": " 1.47 " }, 
-      { "teamA": " COMING UP...   ", "teamB": "  COMING UP... ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " COMING UP...   ", "teamB": " COMING UP... ", "tip": " OVER 2.5 ", "odds": " 1.45 " } ],
+    [ { "teamA": " Ajax  ", "teamB": " Utrecht ", "tip": " OVER 2.5 ", "odds": " 1.35 " }, 
+      { "teamA": " Elversberg ", "teamB": " Stuttgart ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
+      { "teamA": " Athletic Club  ", "teamB": "  Real Madrid  ", "tip": " 2 ", "odds": " 1.65 " }, 
+      { "teamA": " Troyes ", "teamB": "  Lyon ", "tip": " 2 ", "odds": " 2.10 " }, 
+      { "teamA": "Tromsoe Il ", "teamB": "  Ik Start  ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
+      { "teamA": " Tottenham    ", "teamB": "  Arsenal ", "tip": " 2 ", "odds": " 2.15 " }, 
+      { "teamA": " Midtjylland  ", "teamB": "  Silkeborg If  ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Horsens  ", "teamB": "  Copenhagen ", "tip": " OVER 2.5 ", "odds": " 1.95 " }, 
+      { "teamA": " Vojvodina Novi Sad    ", "teamB": "  Novi Pazar ", "tip": " 1 ", "odds": " 1.55 " }, 
+      { "teamA": " Schalke 04   ", "teamB": " Dortmund ", "tip": " 2 ", "odds": " 1.75 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,1,2,2,1,X,2,1,1,2,1,1,2 "] },
