@@ -163,10 +163,10 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " Cyprus ",
-    "time": " Today 5:00 EAT ",
-    "teamA": " Pafos  ",
-    "teamB": " Ypsonas  ",
+    "league": " England ",
+    "time": " Today 22:30 EAT ",
+    "teamA": " Guiseley  ",
+    "teamB": " Notts County  ",
     "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
   
@@ -259,10 +259,10 @@
       "date": "Yesterday",
       "categories": {
 
-        "1 Draw": [ { "country": "spain", "teamA": " Migori Youth ", "teamB": " 3K Fc ", "prediction": " Draw ", "score": " 1-1 ", "odds": " 3.50 ", "result": "WON" } ],
+        "1 Draw": [ { "country": "spain", "teamA": " 3k Fc ", "teamB": " Mathare United ", "prediction": " Draw ", "score": " 0-0 ", "odds": " 3.50 ", "result": "WON" } ],
         "2 Draws": [ 
-            { "country": "italy", "teamA": " Fooland ", "teamB": "  Tractor  ", "prediction": " Draw ", "score": " 0-0 ", "odds": " 3.50 ", "result": "WON" },
-            { "country": "france", "teamA": " ZED ", "teamB": " Wadi Degla ", "prediction": " DRAW ", "score": " 1-1 ", "odds": " 3.30 ", "result": "WON" }
+            { "country": "italy", "teamA": " Fajr Sepasi Fc ", "teamB": "  Esteghlal Khuzestan Fc  ", "prediction": " Draw ", "score": " 2-2 ", "odds": " 3.50 ", "result": "WON" },
+            { "country": "france", "teamA": " Kakamega Homeboyz ", "teamB": " Migori Youth Fc ", "prediction": " DRAW ", "score": " 1-1 ", "odds": " 3.30 ", "result": "WON" }
         ],
         
         "Silver Plan": [ 
