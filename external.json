@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " 3k Fc ", "teamB": " Mathare United  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Pakhtakor ", "teamB": " Tractor Sport Club  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Fajr Sepasi Fc ", "teamB": "  Esteghlal Khuzestan Fc  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Mutondo Stars  ", "teamB": " Kabwe Warriors ", "tip": "Draw", "odds": "3.20" } ],
+    [ { "teamA": " Burgos ", "teamB": "  Cadiz  ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Esteghlal  ", "teamB": " Neftchi ", "tip": "Draw", "odds": "3.20" } ],
     
     "odds2": 
     [ { "teamA": " Pafos ", "teamB": " Ypsonas  ", "tip": " OVER 2.5 ", "odds": " 1.60 " }, 
