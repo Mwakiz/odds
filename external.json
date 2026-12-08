@@ -231,16 +231,16 @@
       { "teamA": " Aston Villa  ", "teamB": " Psg ", "tip": " 2 ", "odds": " 2.15 " } ],
     
     "vip1000": 
-    [ { "teamA": " COMING UP....  ", "teamB": " COMING UP.... ", "tip": " 1", "odds": " 1.86 " }, 
-      { "teamA": " COMING UP.... ", "teamB": " COMING UP.... ", "tip": " DRAW ", "odds": " 3.45 " }, 
-      { "teamA": " COMING UP....   ", "teamB": " COMING UP....  ", "tip": " 2 ", "odds": " 1.85 " }, 
-      { "teamA": " COMING UP.... ", "teamB": " COMING UP.... ", "tip": " DRAW ", "odds": " 3.10 " }, 
-      { "teamA": " COMING UP....  ", "teamB": "  COMING UP....  ", "tip": " OVER 1.5 ", "odds": " 1.35 " }, 
-      { "teamA": " COMING UP....  ", "teamB": "  COMING UP.... ", "tip": " 1 ", "odds": " 1.55 " }, 
-      { "teamA": " COMING UP....   ", "teamB": "  COMING UP....  ", "tip": " OVER 2.5 ", "odds": " 1.68 " }, 
-      { "teamA": " COMING UP....  ", "teamB": "  COMING UP.... ", "tip": " OVER 2.5 ", "odds": " 1.67 " }, 
-      { "teamA": " Viborg Ff   ", "teamB": "  COMING UP.... ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " COMING UP....  ", "teamB": "COMING UP....  ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
+    [ { "teamA": " Aek Athens  ", "teamB": " Galatasaray ", "tip": " GG ", "odds": " 1.65 " }, 
+      { "teamA": " Aston Villa ", "teamB": " Psg ", "tip": " GG ", "odds": " 1.55 " }, 
+      { "teamA": " Napoli    ", "teamB": " Club Brugge  ", "tip": " 1 ", "odds": " 1.85 " }, 
+      { "teamA": " Blackburn  ", "teamB": " Norwich ", "tip": " GG ", "odds": " 1.95 " }, 
+      { "teamA": " Millwall ", "teamB": "  Sheffield Utd   ", "tip": " GG ", "odds": " 1.86 " }, 
+      { "teamA": " Qpr   ", "teamB": "  Wolves ", "tip": " GG ", "odds": " 1.78 " }, 
+      { "teamA": " Swansea  ", "teamB": "  Bolton  ", "tip": " 1 ", "odds": " 1.68 " }, 
+      { "teamA": " West Brom  ", "teamB": "  Cardiff ", "tip": " 1 ", "odds": " 1.67 " }, 
+      { "teamA": " Wrexham   ", "teamB": "  Charlton ", "tip": " 1 ", "odds": " 1.85 " }, 
+      { "teamA": " Sampdoria  ", "teamB": " Modena Fc  ", "tip": " OVER 1.5 ", "odds": " 1.45 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,1,2,2,1,X,2,1,1,2,1,1,2 "] },
