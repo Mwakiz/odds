@@ -205,42 +205,42 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Pakhtakor ", "teamB": " Tractor Sport Club  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " COMING UP.... ", "teamB": " COMING UP....  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Fc Fard Alborz ", "teamB": "   Foolad Khuzestan B Fc  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Esteghlal  ", "teamB": " Neftchi ", "tip": "Draw", "odds": "3.20" } ],
+    [ { "teamA": " COMING UP.... ", "teamB": " COMING UP....  ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " COMING UP....  ", "teamB": " COMING UP.... ", "tip": "Draw", "odds": "3.20" } ],
     
     "odds2": 
-    [ { "teamA": " Esteghlal ", "teamB": " Fk Neftchi Fargona  ", "tip": " DRAW ", "odds": " 3.60 " }, 
-      { "teamA": " Kasimpasa Istanbul  ", "teamB": " Goztepe Izmir ", "tip": " OVER 2.5 ", "odds": " 1.90 " } ],
+    [ { "teamA": " COMING UP.... ", "teamB": " COMING UP....  ", "tip": " DRAW ", "odds": " 3.60 " }, 
+      { "teamA": " COMING UP.... ", "teamB": " COMING UP.... ", "tip": " OVER 2.5 ", "odds": " 1.90 " } ],
     
     "odds3": 
-    [ { "teamA": " Guiseley ", "teamB": "  Notts County ", "tip": " OVER 2.5 ", "odds": " 1.65 " },  
-      { "teamA": "  Pakhtakor  ", "teamB": " Tractor Sport Club  ", "tip": " DRAW ", "odds": " 3.65 " } ],
+    [ { "teamA": " COMING UP.... ", "teamB": "  COMING UP.... ", "tip": " OVER 2.5 ", "odds": " 1.65 " },  
+      { "teamA": "  COMING UP....  ", "teamB": " COMING UP....  ", "tip": " DRAW ", "odds": " 3.65 " } ],
     
     "odds4": 
-    [ { "teamA": " Araz Nakhchivan Pfk  ", "teamB": " Qarabag Fk   ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Sevilla  ", "teamB": " Malaga  ", "tip": " OVER 2.5 ", "odds": " 1.95 " },
-      { "teamA": " Viborg Ff   ", "teamB": " Sonderjyske  ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
+    [ { "teamA": " COMING UP....  ", "teamB": " COMING UP....   ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " COMING UP....  ", "teamB": " COMING UP....  ", "tip": " OVER 2.5 ", "odds": " 1.95 " },
+      { "teamA": " COMING UP....   ", "teamB": " COMING UP....  ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
     
     "odds5": 
-    [ { "teamA": " Rijeka    ", "teamB": "  Lok Zagreb ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
-      { "teamA": " Guiseley   ", "teamB": " Notts County ", "tip": " OVER 2.5 ", "odds": " 1.65" },
-      { "teamA": " Sevilla  ", "teamB": " Malaga ", "tip": " 1 ", "odds": " 1.55 " },
-      { "teamA": " Bnei Sakhnin Fc  ", "teamB": " Hapoel Tel Aviv Fc ", "tip": " OVER 1.5 ", "odds": " 1.35 " } ],
+    [ { "teamA": " COMING UP....    ", "teamB": "  COMING UP.... ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
+      { "teamA": " COMING UP....   ", "teamB": " COMING UP.... ", "tip": " OVER 2.5 ", "odds": " 1.65" },
+      { "teamA": " COMING UP....  ", "teamB": " COMING UP.... ", "tip": " 1 ", "odds": " 1.55 " },
+      { "teamA": " COMING UP....  ", "teamB": " COMING UP.... ", "tip": " OVER 1.5 ", "odds": " 1.35 " } ],
     
     "vip1000": 
-    [ { "teamA": " Acf Fiorentina  ", "teamB": " Cagliari ", "tip": " 1", "odds": " 1.86 " }, 
-      { "teamA": " Rans Nusantara  ", "teamB": " Barito Putera ", "tip": " DRAW ", "odds": " 3.45 " }, 
-      { "teamA": " Jong Fc Utrecht   ", "teamB": " Almere City Fc  ", "tip": " 2 ", "odds": " 1.85 " }, 
-      { "teamA": " Esteghlal ", "teamB": "  Fk Neftchi Fargona ", "tip": " DRAW ", "odds": " 3.10 " }, 
-      { "teamA": " Bnei Sakhnin Fc  ", "teamB": "  Hapoel Tel Aviv Fc  ", "tip": " OVER 1.5 ", "odds": " 1.35 " }, 
-      { "teamA": " Sevilla  ", "teamB": "  Malaga ", "tip": " 1 ", "odds": " 1.55 " }, 
-      { "teamA": " Guiseley   ", "teamB": "  Notts County  ", "tip": " OVER 2.5 ", "odds": " 1.68 " }, 
-      { "teamA": " Rijeka  ", "teamB": "  Lok Zagreb ", "tip": " OVER 2.5 ", "odds": " 1.67 " }, 
-      { "teamA": " Viborg Ff   ", "teamB": "  Sonderjyske ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Araz Nakhchivan Pfk  ", "teamB": " Qarabag Fk  ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
+    [ { "teamA": " COMING UP....  ", "teamB": " COMING UP.... ", "tip": " 1", "odds": " 1.86 " }, 
+      { "teamA": " COMING UP.... ", "teamB": " COMING UP.... ", "tip": " DRAW ", "odds": " 3.45 " }, 
+      { "teamA": " COMING UP....   ", "teamB": " COMING UP....  ", "tip": " 2 ", "odds": " 1.85 " }, 
+      { "teamA": " COMING UP.... ", "teamB": " COMING UP.... ", "tip": " DRAW ", "odds": " 3.10 " }, 
+      { "teamA": " COMING UP....  ", "teamB": "  COMING UP....  ", "tip": " OVER 1.5 ", "odds": " 1.35 " }, 
+      { "teamA": " COMING UP....  ", "teamB": "  COMING UP.... ", "tip": " 1 ", "odds": " 1.55 " }, 
+      { "teamA": " COMING UP....   ", "teamB": "  COMING UP....  ", "tip": " OVER 2.5 ", "odds": " 1.68 " }, 
+      { "teamA": " COMING UP....  ", "teamB": "  COMING UP.... ", "tip": " OVER 2.5 ", "odds": " 1.67 " }, 
+      { "teamA": " Viborg Ff   ", "teamB": "  COMING UP.... ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " COMING UP....  ", "teamB": "COMING UP....  ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,1,2,2,1,X,2,1,1,2,1,1,2 "] },
@@ -259,10 +259,10 @@
       "date": "Yesterday",
       "categories": {
 
-        "1 Draw": [ { "country": "spain", "teamA": " 3k Fc ", "teamB": " Mathare United ", "prediction": " Draw ", "score": " 0-0 ", "odds": " 3.50 ", "result": "WON" } ],
+        "1 Draw": [ { "country": "spain", "teamA": " Kasimpasa ", "teamB": " Goztepe ", "prediction": " Draw ", "score": " 1-1 ", "odds": " 3.50 ", "result": "WON" } ],
         "2 Draws": [ 
-            { "country": "italy", "teamA": " Fajr Sepasi Fc ", "teamB": "  Esteghlal Khuzestan Fc  ", "prediction": " Draw ", "score": " 2-2 ", "odds": " 3.50 ", "result": "WON" },
-            { "country": "france", "teamA": " Kakamega Homeboyz ", "teamB": " Migori Youth Fc ", "prediction": " DRAW ", "score": " 1-1 ", "odds": " 3.30 ", "result": "WON" }
+            { "country": "italy", "teamA": " Fc Fard Alborz  ", "teamB": "  Foolad Khuzestan B Fc  ", "prediction": " Draw ", "score": " 0-0 ", "odds": " 3.50 ", "result": "WON" },
+            { "country": "france", "teamA": " Esteghlal ", "teamB": " Neftchi ", "prediction": " DRAW ", "score": " 1-1 ", "odds": " 3.30 ", "result": "WON" }
         ],
         
         "Silver Plan": [ 
