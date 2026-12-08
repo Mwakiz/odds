@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " COMING UP.... ", "teamB": " COMING UP....  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Baku Sporting  ", "teamB": " Zaqatala Fk  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " COMING UP.... ", "teamB": " COMING UP....  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " COMING UP....  ", "teamB": " COMING UP.... ", "tip": "Draw", "odds": "3.20" } ],
+    [ { "teamA": " Korba ", "teamB": " Ksour Essef  ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Siwelele   ", "teamB": "  Durban City Fc ", "tip": "Draw", "odds": "3.20" } ],
     
     "odds2": 
     [ { "teamA": " COMING UP.... ", "teamB": " COMING UP....  ", "tip": " DRAW ", "odds": " 3.60 " }, 
