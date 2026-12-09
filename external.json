@@ -163,11 +163,11 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " International Clubs ",
+    "league": " Championship ",
     "time": " Today 23:00 EAT ",
-    "teamA": " Aston Villa  ",
-    "teamB": " Psg  ",
-    "pick": "Pick: OVER 2.5 ",
+    "teamA": " Lincoln City  ",
+    "teamB": " Stoke  ",
+    "pick": "Pick: 2 ",
     "confidence": "98"
   
 
@@ -205,42 +205,42 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " El Gaish  ", "teamB": " Wadi Degla Sc ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " COMING UP...  ", "teamB": " COMING UP... ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Korba ", "teamB": " Ksour Essef  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Siwelele   ", "teamB": "  Durban City Fc ", "tip": "Draw", "odds": "3.20" } ],
+    [ { "teamA": " COMING UP... ", "teamB": " COMING UP...  ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " COMING UP...   ", "teamB": "  COMING UP... ", "tip": "Draw", "odds": "3.20" } ],
     
     "odds2": 
-    [ { "teamA": " El Gaish ", "teamB": " Wadi Degla Sc ", "tip": " DRAW ", "odds": " 3.60 " }, 
-      { "teamA": " Aston Villa ", "teamB": " Psg ", "tip": " 2 ", "odds": " 2.10 " } ],
+    [ { "teamA": " COMING UP... ", "teamB": " COMING UP... ", "tip": " DRAW ", "odds": " 3.60 " }, 
+      { "teamA": " COMING UP... ", "teamB": " COMING UP... ", "tip": " 2 ", "odds": " 2.10 " } ],
     
     "odds3": 
-    [ { "teamA": " Al Ittihad Alex ", "teamB": "   Enppi Club ", "tip": " DRAW ", "odds": " 3.10 " },  
-      { "teamA": "  Barcelona ", "teamB": " Man City   ", "tip": " 1 ", "odds": " 2.15 " } ],
+    [ { "teamA": " COMING UP... ", "teamB": "  COMING UP... ", "tip": " DRAW ", "odds": " 3.10 " },  
+      { "teamA": "  COMING UP... ", "teamB": " COMING UP...   ", "tip": " 1 ", "odds": " 2.15 " } ],
     
     "odds4": 
-    [ { "teamA": " Napoli  ", "teamB": " Club Brugge   ", "tip": " 1 ", "odds": " 1.95 " }, 
-      { "teamA": " Aston Villa   ", "teamB": " Psg  ", "tip": " OVER 2.5 ", "odds": " 1.55 " },
-      { "teamA": " Kidderminster    ", "teamB": "Carlisle  ", "tip": " OVER 2.5 ", "odds": " 1.75 " } ],
+    [ { "teamA": " COMING UP...  ", "teamB": " COMING UP...   ", "tip": " 1 ", "odds": " 1.95 " }, 
+      { "teamA": " COMING UP...  ", "teamB": " COMING UP...  ", "tip": " OVER 2.5 ", "odds": " 1.55 " },
+      { "teamA": " COMING UP...    ", "teamB": "COMING UP...  ", "tip": " OVER 2.5 ", "odds": " 1.75 " } ],
     
     "odds5": 
-    [ { "teamA": "Hereford   ", "teamB": "  Buxton ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
-      { "teamA": " Viking Fk    ", "teamB": " Feyenoord ", "tip": " GG ", "odds": " 1.40" },
-      { "teamA": " Barcelona  ", "teamB": " Man City ", "tip": " OVER 2.5 ", "odds": " 1.45 " },
-      { "teamA": " Aston Villa  ", "teamB": " Psg ", "tip": " 2 ", "odds": " 2.15 " } ],
+    [ { "teamA": "COMING UP...   ", "teamB": "  COMING UP... ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
+      { "teamA": " COMING UP...    ", "teamB": " COMING UP... ", "tip": " GG ", "odds": " 1.40" },
+      { "teamA": " COMING UP...  ", "teamB": " COMING UP... ", "tip": " OVER 2.5 ", "odds": " 1.45 " },
+      { "teamA": " COMING UP...  ", "teamB": " COMING UP... ", "tip": " 2 ", "odds": " 2.15 " } ],
     
     "vip1000": 
-    [ { "teamA": " Aek Athens  ", "teamB": " Galatasaray ", "tip": " GG ", "odds": " 1.65 " }, 
-      { "teamA": " Aston Villa ", "teamB": " Psg ", "tip": " GG ", "odds": " 1.55 " }, 
-      { "teamA": " Napoli    ", "teamB": " Club Brugge  ", "tip": " 1 ", "odds": " 1.85 " }, 
-      { "teamA": " Blackburn  ", "teamB": " Norwich ", "tip": " GG ", "odds": " 1.95 " }, 
-      { "teamA": " Millwall ", "teamB": "  Sheffield Utd   ", "tip": " GG ", "odds": " 1.86 " }, 
-      { "teamA": " Qpr   ", "teamB": "  Wolves ", "tip": " GG ", "odds": " 1.78 " }, 
-      { "teamA": " Swansea  ", "teamB": "  Bolton  ", "tip": " 1 ", "odds": " 1.68 " }, 
-      { "teamA": " West Brom  ", "teamB": "  Cardiff ", "tip": " 1 ", "odds": " 1.67 " }, 
-      { "teamA": " Wrexham   ", "teamB": "  Charlton ", "tip": " 1 ", "odds": " 1.85 " }, 
-      { "teamA": " Sampdoria  ", "teamB": " Modena Fc  ", "tip": " OVER 1.5 ", "odds": " 1.45 " } ],
+    [ { "teamA": " COMING UP... ", "teamB": " COMING UP... ", "tip": " GG ", "odds": " 1.65 " }, 
+      { "teamA": " COMING UP... ", "teamB": " COMING UP... ", "tip": " GG ", "odds": " 1.55 " }, 
+      { "teamA": " COMING UP...    ", "teamB": "COMING UP...  ", "tip": " 1 ", "odds": " 1.85 " }, 
+      { "teamA": " COMING UP...  ", "teamB": " COMING UP... ", "tip": " GG ", "odds": " 1.95 " }, 
+      { "teamA": " COMING UP... ", "teamB": "  COMING UP...  ", "tip": " GG ", "odds": " 1.86 " }, 
+      { "teamA": " COMING UP...   ", "teamB": "  COMING UP... ", "tip": " GG ", "odds": " 1.78 " }, 
+      { "teamA": " COMING UP...  ", "teamB": "  COMING UP...  ", "tip": " 1 ", "odds": " 1.68 " }, 
+      { "teamA": " COMING UP... ", "teamB": "  COMING UP... ", "tip": " 1 ", "odds": " 1.67 " }, 
+      { "teamA": " COMING UP...   ", "teamB": "  COMING UP... ", "tip": " 1 ", "odds": " 1.85 " }, 
+      { "teamA": " COMING UP...  ", "teamB": " COMING UP...  ", "tip": " OVER 1.5 ", "odds": " 1.45 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,1,2,2,1,X,2,1,1,2,1,1,2 "] },
@@ -259,10 +259,10 @@
       "date": "Yesterday",
       "categories": {
 
-        "1 Draw": [ { "country": "spain", "teamA": " Kasimpasa ", "teamB": " Goztepe ", "prediction": " Draw ", "score": " 1-1 ", "odds": " 3.50 ", "result": "WON" } ],
+        "1 Draw": [ { "country": "spain", "teamA": " El Gaish ", "teamB": "  Wadi Degla Sc ", "prediction": " Draw ", "score": " 1-1 ", "odds": " 3.50 ", "result": "WON" } ],
         "2 Draws": [ 
-            { "country": "italy", "teamA": " Fc Fard Alborz  ", "teamB": "  Foolad Khuzestan B Fc  ", "prediction": " Draw ", "score": " 0-0 ", "odds": " 3.50 ", "result": "WON" },
-            { "country": "france", "teamA": " Esteghlal ", "teamB": " Neftchi ", "prediction": " DRAW ", "score": " 1-1 ", "odds": " 3.30 ", "result": "WON" }
+            { "country": "italy", "teamA": " Korba  ", "teamB": "  Ksour Essef  ", "prediction": " Draw ", "score": " 0-0 ", "odds": " 3.50 ", "result": "WON" },
+            { "country": "france", "teamA": " Al Ittihad Alex ", "teamB": " Enppi Club ", "prediction": " DRAW ", "score": " 2-2 ", "odds": " 3.30 ", "result": "WON" }
         ],
         
         "Silver Plan": [ 
