@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Gorilla Fc  ", "teamB": " Kigali ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Rs Berkane  ", "teamB": " As Far Rabat ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Fk Sutjeska Niksic ", "teamB": " Fk Buducnost  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Persebaya Surabaya  ", "teamB": "  Dewa United  ", "tip": "Draw", "odds": "3.20" } ],
+    [ { "teamA": " Empoli Fc ", "teamB": " Fc Sudtirol Bolzano  ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Zamalek Sc  ", "teamB": "  Al Masry Club ", "tip": "Draw", "odds": "3.20" } ],
     
     "odds2": 
     [ { "teamA": " Lask  ", "teamB": " Fenerbahce ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
