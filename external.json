@@ -231,16 +231,13 @@
       { "teamA": " Magdeburg  ", "teamB": " Nuremberg", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
     
     "vip1000": 
-    [ { "teamA": " Fc Salzburg   ", "teamB": " Sparta Prague ", "tip": " 1 ", "odds": " 2.05 " }, 
-      { "teamA": " Marseille ", "teamB": " Celta Vigo ", "tip": " 1 ", "odds": " 2.55 " }, 
-      { "teamA": " Lyon   ", "teamB": " Union Saint-gilloise ", "tip": " 1 ", "odds": " 2.65 " }, 
-      { "teamA": " Fc Copenhagen   ", "teamB": " Fc Lugano ", "tip": " 1 ", "odds": " 1.95 " }, 
-      { "teamA": " Persijap Jepara   ", "teamB": "  Persita Tangerang ", "tip": " 2 ", "odds": " 1.90 " }, 
-      { "teamA": " Hapoel Herzelia Fc  ", "teamB": " Hapoel Hadera Fc  ", "tip": " 2 ", "odds": " 1.95 " }, 
-      { "teamA": " Leverkusen  ", "teamB": "  Besiktas  ", "tip": " GG ", "odds": " 1.56 " }, 
-      { "teamA": " Agf Aarhus  ", "teamB": "  Twente ", "tip": " 2 ", "odds": " 2.40 " }, 
-      { "teamA": " Trabzonspor   ", "teamB": "  Fk Jablonec ", "tip": " 1 ", "odds": " 1.55 " }, 
-      { "teamA": " Omonia Nicosi  ", "teamB": " Celtic", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
+    [ { "teamA": " Elche  ", "teamB": " Sevilla ", "tip": " 2 ", "odds": " 2.05 " }, 
+      { "teamA": " Kas Eupen ", "teamB": " Kaa Gent U23  ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Hamburg   ", "teamB": " Schalke 04 ", "tip": " OVER 2.5 ", "odds": " 1.85 " }, 
+      { "teamA": " Magdeburg  ", "teamB": " Nuremberg ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Etoile Carouge  ", "teamB": "  Stade Nyonnais", "tip": " OVER 2.5 ", "odds": " 1.60 " }, 
+      { "teamA": " Corum  ", "teamB": " Amed Sportif Faaliyetler  ", "tip": " OVER 2.5  ", "odds": " 1.95 " }, 
+      { "teamA": " Bangor  ", "teamB": " Linfield Fc ", "tip": " OVER 2.5 ", "odds": " 1.95 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,2,2,1,2,2,X,1,2,1,1,X,1 "] },
