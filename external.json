@@ -163,10 +163,10 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " Super Lig ",
-    "time": " Today 8:00 EAT ",
-    "teamA": " Corum  ",
-    "teamB": " Amed Sportif Faaliyetler ",
+    "league": " North Macedonia, 1. MFL ",
+    "time": " Today 2:00 EAT ",
+    "teamA": " Fk Vardar Skopje ",
+    "teamB": " Fk Skopje  ",
     "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
   
@@ -212,32 +212,34 @@
       { "teamA": " Boulogne ", "teamB": "  Rodez ", "tip": "Draw", "odds": "3.20" } ],
     
     "odds2": 
-    [ { "teamA": " Kas Eupen  ", "teamB": " Kaa Gent U23 ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Corum ", "teamB": " Amed Sportif Faaliyetler ", "tip": " OVER 2.5 ", "odds": " 1.89 " } ],
+    [ { "teamA": " Como   ", "teamB": " Bologna", "tip": " OVER 2.5 ", "odds": " 1.86 " }, 
+      { "teamA": " Fk Vardar Skopje  ", "teamB": " Fk Skopje ", "tip": " OVER 2.5 ", "odds": " 1.59 " } ],
     
     "odds3": 
-    [ { "teamA": " Elche   ", "teamB": "  Sevilla ", "tip": " 2 ", "odds": " 2.15 " },  
-      { "teamA": "  Krc Genk  ", "teamB": " Oud-heverlee Leuven  ", "tip": " 1 ", "odds": " 1.75 " } ],
+    [ { "teamA": " Cesena Fc  ", "teamB": "  Palermo Fc  ", "tip": " 2 ", "odds": " 2.15 " },  
+      { "teamA": "  Psg ", "teamB": " Paris ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
     
     "odds4": 
-    [ { "teamA": " Bangor Fc ", "teamB": " Linfield Fc  ", "tip": " OVER 2.5 ", "odds": " 1.85 " }, 
-      { "teamA": " Viktoria Cologne ", "teamB": " Dusseldorf", "tip": " 1 ", "odds": " 1.75 " },
-      { "teamA": " Everton Women   ", "teamB": " FArsenal W  ", "tip": " 2 ", "odds": " 1.45 " } ],
+    [ { "teamA": " Dortmund ", "teamB": " Augsburg  ", "tip": " GG ", "odds": " 1.55 " }, 
+      { "teamA": " Borussia (Mg)  ", "teamB": "  Eintracht Fr ", "tip": " OVER 2.5 ", "odds": " 1.55 " },
+      { "teamA": " Man City   ", "teamB": " Chelsea  ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
     
     "odds5": 
-    [ { "teamA": " Hamburg  ", "teamB": "  Schalke 04 ", "tip": " 1 ", "odds": " 2.55 " }, 
-      { "teamA": " Fury, Tyson   ", "teamB": " Joshua, Anthony  ", "tip": " 2 ", "odds": " 1.75" },
-      { "teamA": " Elche ", "teamB": " Sevilla ", "tip": " OVER 2.5 ", "odds": " 2.15 " },
-      { "teamA": " Magdeburg  ", "teamB": " Nuremberg", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
+    [ { "teamA": " 1. Fc Cologne   ", "teamB": "  Leipzig ", "tip": " 2 ", "odds": " 1.95 " }, 
+      { "teamA": " Paderborn   ", "teamB": " Elversberg ", "tip": " OVER 2.5 ", "odds": " 1.55 " },
+      { "teamA": " Malaga ", "teamB": " Barcelona ", "tip": " HT1 - OVER 1.5 ", "odds": " 1.75 " },
+      { "teamA": " Mk Dons  ", "teamB": " Cambridge United ", "tip": " OVER 1.5 ", "odds": " 1.35 " } ],
     
     "vip1000": 
-    [ { "teamA": " Elche  ", "teamB": " Sevilla ", "tip": " 2 ", "odds": " 2.05 " }, 
-      { "teamA": " Kas Eupen ", "teamB": " Kaa Gent U23  ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Hamburg   ", "teamB": " Schalke 04 ", "tip": " OVER 2.5 ", "odds": " 1.85 " }, 
-      { "teamA": " Magdeburg  ", "teamB": " Nuremberg ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Etoile Carouge  ", "teamB": "  Stade Nyonnais", "tip": " OVER 2.5 ", "odds": " 1.60 " }, 
-      { "teamA": " Corum  ", "teamB": " Amed Sportif Faaliyetler  ", "tip": " OVER 2.5  ", "odds": " 1.95 " }, 
-      { "teamA": " Bangor  ", "teamB": " Linfield Fc ", "tip": " OVER 2.5 ", "odds": " 1.95 " } ],
+    [ { "teamA": " West Ham  ", "teamB": " Bristol City  ", "tip": " OVER 2.5 ", "odds": " 1.75 " }, 
+      { "teamA": " Cesena Fc ", "teamB": " Palermo Fc  ", "tip": " 2 ", "odds": " 2.12 " }, 
+      { "teamA": " Al-nassr Fc   ", "teamB": " Al-shabab Fc (Sa)", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
+      { "teamA": " Malaga  ", "teamB": " Barcelona ", "tip": " HT1 - OVER1.5 ", "odds": " 1.78 " }, 
+      { "teamA": " Borussia (Mg) ", "teamB": "  Eintracht Fr ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
+      { "teamA": " 1. Fc Cologne ", "teamB": "  Leipzig ", "tip": " 2 ", "odds": " 1.95 " }, 
+      { "teamA": " Como  ", "teamB": "  Bologna ", "tip": " OVER 2.5 ", "odds": " 1.82 " }, 
+      { "teamA": " Paderborn   ", "teamB": " Elversberg  ", "tip": " OVER 2.5  ", "odds": " 1.59 " }, 
+      { "teamA": " Psg   ", "teamB": " Paris", "tip": " OVER 2.5 ", "odds": " 1.58 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,2,2,1,2,2,X,1,2,1,1,X,1 "] },
