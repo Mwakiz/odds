@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Sant Andreu  ", "teamB": "  Alcorcon ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Fajr Sepasi Fc ", "teamB": "  Tractor Sport Club  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Widad Sp. Tamara ", "teamB": " Fus Rabat  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Boulogne ", "teamB": "  Rodez ", "tip": "Draw", "odds": "3.20" } ],
+    [ { "teamA": " Al-gharraf Sc ", "teamB": " Zakho ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Massira  ", "teamB": "  Olympique De Safi ", "tip": "Draw", "odds": "3.20" } ],
     
     "odds2": 
     [ { "teamA": " Como   ", "teamB": " Bologna", "tip": " OVER 2.5 ", "odds": " 1.86 " }, 
