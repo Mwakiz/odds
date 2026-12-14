@@ -231,16 +231,16 @@
       { "teamA": " Crystal Palace  ", "teamB": " Man Utd ", "tip": " OVER 2.5 ", "odds": " 1.60 " } ],
     
     "vip1000": 
-    [ { "teamA": " Arsenal ", "teamB": " Bournemouth  ", "tip": " 1 ", "odds": " 1.75 " }, 
-      { "teamA": " Werder Bremen ", "teamB": " Leverkusen ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
-      { "teamA": " Lask ", "teamB": " Austria Wien ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
-      { "teamA": " Groningen  ", "teamB": " Feyenoord ", "tip": " OVER2.5 ", "odds": " 1.58 " }, 
-      { "teamA": " Virtus Entella ", "teamB": " Arezzo ", "tip": " OVER 1.5  ", "odds": " 1.55 " }, 
-      { "teamA": " Hoffenheim   ", "teamB": "  Bayern Munich ", "tip": " OVER 2.5 ", "odds": " 1.44 " }, 
-      { "teamA": " Coventry City   ", "teamB": " Aston Villa   ", "tip": " OVER 1.5  ", "odds": " 1.30 " }, 
-      { "teamA": " Midtjylland   ", "teamB": "  Copenhagen ", "tip": " OVER 2.5 ", "odds": " 1.44 " }, 
-      { "teamA": " Mainz ", "teamB": " Freiburg  ", "tip": " 2  ", "odds": " 2.90 " }, 
-      { "teamA": " Inter Milan ", "teamB": "  Torino ", "tip": " OVER 2.5 ", "odds": " 1.58 " } ],
+    [ { "teamA": " Teplice ", "teamB": " Sparta Prague  ", "tip": " 2 ", "odds": " 1.80 " }, 
+      { "teamA": " Karpaty Lviv  ", "teamB": " Fc Kryvbas Kriviy Rih ", "tip": " 1 ", "odds": " 1.50 " }, 
+      { "teamA": " Benfica  ", "teamB": " Braga ", "tip": " 1 ", "odds": " 1.55 " }, 
+      { "teamA": " Neftchi Baku Pfc  ", "teamB": " Imisli Fk ", "tip": " 1 ", "odds": " 1.45 " }, 
+      { "teamA": " Ferencvaros  ", "teamB": " Puskas Akademia Felcsuta ", "tip": " 1  ", "odds": " 1.55 " }, 
+      { "teamA": " Fc Volendam    ", "teamB": "  Fc Eindhoven ", "tip": " 1 ", "odds": " 1.85 " }, 
+      { "teamA": " Atalanta Bc   ", "teamB": " Genoa  ", "tip": " 1  ", "odds": " 1.90 " }, 
+      { "teamA": " uran Tovuz    ", "teamB": "  Araz Nakhchivan Pfk ", "tip": " 1 ", "odds": " 1.44 " }, 
+      { "teamA": " Juventus ", "teamB": " Monza  ", "tip": " 1  ", "odds": " 1.45 " }, 
+      { "teamA": " Al-tai  ", "teamB": "  Al-najma ", "tip": " 1 ", "odds": " 1.70 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,2,2,1,2,2,X,1,2,1,1,X,1 "] },
