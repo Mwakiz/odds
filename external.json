@@ -205,10 +205,10 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " El Gouna  ", "teamB": "  Abo Qair Semads   ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Stellenbosch Fc  ", "teamB": "  Milford Fc  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " El Gouna   ", "teamB": " Abo Qair Semads ", "tip": "Draw", "odds": "3.50" }, 
+    [ { "teamA": " Stellenbosch Fc   ", "teamB": " Milford Fc ", "tip": "Draw", "odds": "3.50" }, 
       { "teamA": " Doncaster  ", "teamB": "  Oxford United ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
