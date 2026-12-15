@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Espanyol ", "teamB": "  Celta Vigo   ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " El Gouna  ", "teamB": "  Abo Qair Semads   ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Espanyol  ", "teamB": " Celta Vigo ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Loznica  ", "teamB": "  Metalac Gornji Milanovac ", "tip": "Draw", "odds": "3.20" } ],
+    [ { "teamA": " El Gouna   ", "teamB": " Abo Qair Semads ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Doncaster  ", "teamB": "  Oxford United ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
     [ { "teamA": " Juventus  ", "teamB": " Monza  ", "tip": " 1 ", "odds": " 1.56 " }, 
