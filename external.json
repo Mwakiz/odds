@@ -163,11 +163,11 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " Italy, Serie A ",
-    "time": " Today 22:45 EAT ",
-    "teamA": " Cartagena  ",
-    "teamB": " Sevilla  ",
-    "pick": "Pick: HT/FT 2/2",
+    "league": " Indonesia, Super League ",
+    "time": " Today 11:30 EAT ",
+    "teamA": " Persija Jakarta  ",
+    "teamB": " Madura United  ",
+    "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
   
 
@@ -205,40 +205,40 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Stellenbosch Fc  ", "teamB": "  Milford Fc  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Posta Ranger   ", "teamB": "  Migori Youth Fc  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Stellenbosch Fc   ", "teamB": " Milford Fc ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Doncaster  ", "teamB": "  Oxford United ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " Posta Ranger   ", "teamB": " Migori Youth Fc  ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Arab Constractors  ", "teamB": "  Modern Sport  ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
-    [ { "teamA": " Queens Park Rangers ", "teamB": " Swansea City U21   ", "tip": " 2 ", "odds": " 2.16 " }, 
-      { "teamA": " Cartagena   ", "teamB": " Sevilla ", "tip": " HT/FT 2/2 ", "odds": " 2.17 " } ],
+    [ { "teamA": " Persija Jakarta  ", "teamB": " Madura United  ", "tip": " OVER 2.5 ", "odds": " 1.56 " }, 
+      { "teamA": " Paris Saint-germain W   ", "teamB": " Juventus Turin W  ", "tip": " OVER 2.5 ", "odds": " 1.57 " } ],
     
     "odds3": 
-    [ { "teamA": " Cartagena  ", "teamB": "  Sevilla  ", "tip": " OVER 2.5 ", "odds": " 1.65 " },  
-      { "teamA": "  Al-ahli Saudi Fc ", "teamB": " Al-ittifaq Fc  ", "tip": " 1 ", "odds": " 1.55 " } ],
+    [ { "teamA": " Napoli  ", "teamB": "  Acf Fiorentina   ", "tip": " 1 ", "odds": " 1.75 " },  
+      { "teamA": "  Al Mokawloon  ", "teamB": " Future Fc  ", "tip": " UNDER 2.5 ", "odds": " 1.55 " } ],
     
     "odds4": 
-    [ { "teamA": " Zamora  ", "teamB": " Betis  ", "tip": " 2 ", "odds": " 1.44 " }, 
-      { "teamA": " Zaragoza  ", "teamB": "  Barcelona ", "tip": " HT1 - OVER1.5 ", "odds": " 1.75 " },
-      { "teamA": " Wadi Degla  ", "teamB": "  Ceramica Cleopatra  ", "tip": " OVER 2.5 ", "odds": " 2.40 " } ],
+    [ { "teamA": " Persija Jakarta  ", "teamB": " Madura United   ", "tip": " OVER 2.5 ", "odds": " 1.54 " }, 
+      { "teamA": " Paris Saint-germain W   ", "teamB": "  Juventus Turin W ", "tip": " OVER2.5 ", "odds": " 1.57 " },
+      { "teamA": " Fiorentina   ", "teamB": "  Bologna Fc  ", "tip": " 1 ", "odds": " 2.20 " } ],
     
     "odds5": 
-    [ { "teamA": " Bologna  ", "teamB": "  Palermo Fc ", "tip": " GG", "odds": " 1.91 " }, 
-      { "teamA": " Fc Holon Yirmiyahu  ", "teamB": " Hapoel Herzelia Fc ", "tip": " 1 ", "odds": " 2.15 " },
-      { "teamA": " Zamora  ", "teamB": " Betis ", "tip": " 2 ", "odds": " 1.45 " },
-      { "teamA": " Zaragoza ", "teamB": " Barcelona ", "tip": " OVER 3.5 ", "odds": " 1.50 " } ],
+    [ { "teamA": " Paris Saint-germain W  ", "teamB": " Juventus Turin W  ", "tip": " OVER 2.5 ", "odds": " 1.51 " }, 
+      { "teamA": " Al-shabab Fc (Sa) ", "teamB": " Neom Sc  ", "tip": " GG ", "odds": " 1.60 " },
+      { "teamA": " Reus Fc Reddis ", "teamB": " Real Sociedad  ", "tip": " OVER 2.5 ", "odds": " 1.55 " },
+      { "teamA": " Napoli  ", "teamB": " Acf Fiorentina ", "tip": " 1 ", "odds": " 1.75 " } ],
     
     "vip1000": 
-    [ { "teamA": " Zaragoza ", "teamB": " Barcelona ", "tip": " HT1 - OVER 1.5 ", "odds": " 1.80 " }, 
-      { "teamA": " Guiseley ", "teamB": " Bamber ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
-      { "teamA": " Al-ahli Saudi  ", "teamB": " Al-ittifaq Fc", "tip": " OVER 2.5  ", "odds": " 1.55 " }, 
-      { "teamA": " Cartagena     ", "teamB": "  Sevilla ", "tip": " HT/FT 2/2 ", "odds": " 2.25 " }, 
-      { "teamA": " Wadi Degla Sc  ", "teamB": " Ceramica Cleopatra   ", "tip": " OVER 1.5  ", "odds": " 1.40 " }, 
-      { "teamA": " Zamora   ", "teamB": "  Betis ", "tip": " 2 ", "odds": " 1.55 " }, 
-      { "teamA": " Queens Park Rangers  ", "teamB": " Swansea City U21  ", "tip": " 2  ", "odds": " 2.15 " }, 
-      { "teamA": " El Gouna ", "teamB": "  Abo Qair Semads  ", "tip": " DRAW ", "odds": " 3.20 " } ],
+    [ { "teamA": " Persija Jakarta ", "teamB": " Madura United  ", "tip": " OVER 2.5 ", "odds": " 1.60 " }, 
+      { "teamA": " Paris Saint-germain W ", "teamB": " Juventus Turin W  ", "tip": " OVER 2.5 ", "odds": " 1.68 " }, 
+      { "teamA": " Liverpool   ", "teamB": " Bournemouth ", "tip": " OVER 2.5  ", "odds": " 1.65 " }, 
+      { "teamA": " Reus Fc Reddis     ", "teamB": "  Real Sociedad  ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Posta Ranger   ", "teamB": " Migori Youth Fc   ", "tip": " DRAW  ", "odds": " 3.40 " }, 
+      { "teamA": " Napoli    ", "teamB": "  Acf Fiorentina ", "tip": " 1 ", "odds": " 1.75 " }, 
+      { "teamA": " K Beerschot   ", "teamB": " Club Brugge Kv U23  ", "tip": " OVER 2.5  ", "odds": " 1.45 " }, 
+      { "teamA": " Al-shabab Fc (Sa) ", "teamB": "  Neom Sc  ", "tip": " OVER 2.5 ", "odds": " 1.70 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP# X,2,2,1,2,2,X,1,2,1,1,X,1 "] },
