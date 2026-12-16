@@ -163,10 +163,10 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " Indonesia, Super League ",
-    "time": " Today 11:30 EAT ",
-    "teamA": " Persija Jakarta  ",
-    "teamB": " Madura United  ",
+    "league": " England, EFL Cup ",
+    "time": " Today 23:00 EAT ",
+    "teamA": " Liverpool ",
+    "teamB": " Bournemouth  ",
     "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
   
@@ -205,14 +205,14 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Posta Ranger   ", "teamB": "  Migori Youth Fc  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Al Mokawloon  ", "teamB": "  Future Fc ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Posta Ranger   ", "teamB": " Migori Youth Fc  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Arab Constractors  ", "teamB": "  Modern Sport  ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " Al Mokawloon  ", "teamB": " Future Fc  ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Enppi Club  ", "teamB": "  El Gaish ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
-    [ { "teamA": " Persija Jakarta  ", "teamB": " Madura United  ", "tip": " OVER 2.5 ", "odds": " 1.56 " }, 
+    [ { "teamA": " Al-shabab Fc (Sa)  ", "teamB": " Neom  ", "tip": " OVER 2.5 ", "odds": " 1.56 " }, 
       { "teamA": " Paris Saint-germain W   ", "teamB": " Juventus Turin W  ", "tip": " OVER 2.5 ", "odds": " 1.57 " } ],
     
     "odds3": 
@@ -220,7 +220,7 @@
       { "teamA": "  Al Mokawloon  ", "teamB": " Future Fc  ", "tip": " UNDER 2.5 ", "odds": " 1.55 " } ],
     
     "odds4": 
-    [ { "teamA": " Persija Jakarta  ", "teamB": " Madura United   ", "tip": " OVER 2.5 ", "odds": " 1.54 " }, 
+    [ { "teamA": " Newcastle United Wfc ", "teamB": " Manchester United Wfc ", "tip": " OVER 2.5 ", "odds": " 1.54 " }, 
       { "teamA": " Paris Saint-germain W   ", "teamB": "  Juventus Turin W ", "tip": " OVER2.5 ", "odds": " 1.57 " },
       { "teamA": " Fiorentina   ", "teamB": "  Bologna Fc  ", "tip": " 1 ", "odds": " 2.20 " } ],
     
@@ -231,7 +231,7 @@
       { "teamA": " Napoli  ", "teamB": " Acf Fiorentina ", "tip": " 1 ", "odds": " 1.75 " } ],
     
     "vip1000": 
-    [ { "teamA": " Persija Jakarta ", "teamB": " Madura United  ", "tip": " OVER 2.5 ", "odds": " 1.60 " }, 
+    [ { "teamA": " Newcastle United Wfc  ", "teamB": " Manchester United Wfc ", "tip": " OVER 2.5 ", "odds": " 1.60 " }, 
       { "teamA": " Paris Saint-germain W ", "teamB": " Juventus Turin W  ", "tip": " OVER 2.5 ", "odds": " 1.68 " }, 
       { "teamA": " Liverpool   ", "teamB": " Bournemouth ", "tip": " OVER 2.5  ", "odds": " 1.65 " }, 
       { "teamA": " Reus Fc Reddis     ", "teamB": "  Real Sociedad  ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
