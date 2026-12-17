@@ -205,27 +205,27 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Al Mokawloon  ", "teamB": "  Future Fc ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Bandari   ", "teamB": "  Mara Sugar Fc ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Al Mokawloon  ", "teamB": " Future Fc  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Enppi Club  ", "teamB": "  El Gaish ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " Aps Bomet Fc  ", "teamB": " Tusker  ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Shams Azar Qazvin  ", "teamB": " Mes Shahr-e Babak ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
     [ { "teamA": " Crvena Zvezda   ", "teamB": " Trabzonspor  ", "tip": " OVER 2.5 ", "odds": " 1.76 " }, 
       { "teamA": " Braga  ", "teamB": "  Kf Egnatia Rrogozhine  ", "tip": " OVER 2.5 ", "odds": " 1.67 " } ],
     
     "odds3": 
-    [ { "teamA": " Napoli  ", "teamB": "  Acf Fiorentina   ", "tip": " 1 ", "odds": " 1.75 " },  
-      { "teamA": "  Al Mokawloon  ", "teamB": " Future Fc  ", "tip": " UNDER 2.5 ", "odds": " 1.55 " } ],
+    [ { "teamA": " Ajax   ", "teamB": "  Getafe  ", "tip": " 1 ", "odds": " 1.55 " },  
+      { "teamA": " Kauno Zalgiris  ", "teamB": " Freiburg ", "tip": " OVER 2.5 ", "odds": " 1.75 " } ],
     
     "odds4": 
-    [ { "teamA": " Newcastle United Wfc ", "teamB": " Manchester United Wfc ", "tip": " OVER 2.5 ", "odds": " 1.54 " }, 
-      { "teamA": " Paris Saint-germain W   ", "teamB": "  Juventus Turin W ", "tip": " OVER2.5 ", "odds": " 1.57 " },
-      { "teamA": " Fiorentina   ", "teamB": "  Bologna Fc  ", "tip": " 1 ", "odds": " 2.20 " } ],
+    [ { "teamA": " Panathinaikos  ", "teamB": " Brighton ", "tip": " 2 ", "odds": " 1.54 " }, 
+      { "teamA": " Ajax  ", "teamB": "  Getafe ", "tip": " HT1 - OVER 1.5 ", "odds": " 2.27 " },
+      { "teamA": " Lugano   ", "teamB": "  St. Truidense Vv  ", "tip": " 1 ", "odds": " 2.20 " } ],
     
     "odds5": 
-    [ { "teamA": " Ajax ", "teamB": " Getafe ", "tip": " 1 ", "odds": " 1.51 " }, 
+    [ { "teamA": " Fk Borac Banja Luka ", "teamB": " Riga Fc  ", "tip": " 1 ", "odds": " 1.95 " }, 
       { "teamA": " Kauno Zalgiris ", "teamB": "Freiburg ", "tip": " OVER 2.5 ", "odds": " 1.75 " },
       { "teamA": " Pafos ", "teamB": "  Hearts ", "tip": " OVER 2.5 ", "odds": " 1.65 " },
       { "teamA": " Kaa Gent ", "teamB": " Sk Brann ", "tip": " OVER 2.5 ", "odds": " 1.60 " } ],
