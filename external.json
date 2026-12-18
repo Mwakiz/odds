@@ -205,10 +205,10 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Al Mehalla   ", "teamB": "  El Sekka El Hadid  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Nimes   ", "teamB": "  Cannes  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " El Mansurah  ", "teamB": " Proxy Sc   ", "tip": "Draw", "odds": "3.50" }, 
+    [ { "teamA": " Nimes  ", "teamB": " Cannes  ", "tip": "Draw", "odds": "3.50" }, 
       { "teamA": " Olympique Akbou  ", "teamB": " Es Setif ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
