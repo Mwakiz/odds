@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Cadiz  ", "teamB": "  Sporting Gijon  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Al Mehalla   ", "teamB": "  El Sekka El Hadid  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Cadiz  ", "teamB": " Sporting Gijon  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Shams Azar Qazvin  ", "teamB": " Mes Shahr-e Babak ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " El Mansurah  ", "teamB": " Proxy Sc   ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Olympique Akbou  ", "teamB": " Es Setif ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
     [ { "teamA": " Kasimpasa Istanbul   ", "teamB": " Fenerbahce  ", "tip": " OVER 2.5 ", "odds": " 1.66 " }, 
