@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Nimes   ", "teamB": "  Cannes  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Chabab Mohammedia   ", "teamB": "  Sportive Boujaad  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Nimes  ", "teamB": " Cannes  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Olympique Akbou  ", "teamB": " Es Setif ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " Chabab Mohammedia   ", "teamB": " Sportive Boujaad  ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Metlaoui  ", "teamB": " Bizertin ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
     [ { "teamA": " Wigan   ", "teamB": " Peterborough  ", "tip": " OVER 2.5 ", "odds": " 1.85 " }, 
