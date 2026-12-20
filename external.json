@@ -216,13 +216,13 @@
       { "teamA": " Lyon  ", "teamB": "  Nancy  ", "tip": " OVER 2.5 ", "odds": " 1.75 " } ],
     
     "odds3": 
-    [ { "teamA": " Wolfsburg    ", "teamB": "  Bielefeld  ", "tip": " OVER 2.5 ", "odds": " 1.80 " },  
-      { "teamA": " Ac Milan   ", "teamB": " Como ", "tip": " 1 ", "odds": " 2.75 " } ],
+    [ { "teamA": " Celta Vigo   ", "teamB": "  Atletico Madrid   ", "tip": " 2 ", "odds": " 2.20 " },  
+      { "teamA": " Rayo Vallecano   ", "teamB": " Malaga ", "tip": " OVER 2.5 ", "odds": " 1.75 " } ],
     
     "odds4": 
-    [ { "teamA": " Ujpest   ", "teamB": " Ferencvaros ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Al Qadsiah    ", "teamB": "  Al-ahli Saudi Fc ", "tip": " OVER 2.5 ", "odds": " 1.57 " },
-      { "teamA": " Cosmos Serravalle   ", "teamB": "  Sp Tre Fiori  ", "tip": " 1 ", "odds": " 1.75 " } ],
+    [ { "teamA": " Freiburg   ", "teamB": " Stuttgart ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
+      { "teamA": " Servette Geneva   ", "teamB": " Young Boys  ", "tip": " 2 ", "odds": " 1.90 " },
+      { "teamA": " Mineiro   ", "teamB": "  Real Sc Queluz  ", "tip": " 2 ", "odds": " 1.75 " } ],
     
     "odds5": 
     [ { "teamA": " Liverpool  ", "teamB": " Tottenham  ", "tip": " GG ", "odds": " 1.70 " }, 
