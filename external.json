@@ -163,10 +163,10 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " England, League One ",
-    "time": " Today 6:00 EAT ",
-    "teamA": " Wigan  ",
-    "teamB": " Peterborough  ",
+    "league": " France, Coupe de France ",
+    "time": " Today 4:45 EAT ",
+    "teamA": " Lyon ",
+    "teamB": " Nancy ",
     "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
   
@@ -212,8 +212,8 @@
       { "teamA": " Metlaoui  ", "teamB": " Bizertin ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
-    [ { "teamA": " Wigan   ", "teamB": " Peterborough  ", "tip": " OVER 2.5 ", "odds": " 1.85 " }, 
-      { "teamA": " Bournemouth  ", "teamB": "  Coventry City  ", "tip": " OVER 2.5 ", "odds": " 1.67 " } ],
+    [ { "teamA": " Aberdeen   ", "teamB": " Celtic  ", "tip": " 2 ", "odds": " 1.85 " }, 
+      { "teamA": " Lyon  ", "teamB": "  Nancy  ", "tip": " OVER 2.5 ", "odds": " 1.75 " } ],
     
     "odds3": 
     [ { "teamA": " Wolfsburg    ", "teamB": "  Bielefeld  ", "tip": " OVER 2.5 ", "odds": " 1.80 " },  
