@@ -220,15 +220,15 @@
       { "teamA": " Mumbai City   ", "teamB": "  Inter Kashi Fc ", "tip": " OVER 1.5 ", "odds": " 1.35 " } ],
     
     "odds4": 
-    [ { "teamA": " Freiburg   ", "teamB": " Stuttgart ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
-      { "teamA": " Servette Geneva   ", "teamB": " Young Boys  ", "tip": " 2 ", "odds": " 1.90 " },
-      { "teamA": " Mineiro   ", "teamB": "  Real Sc Queluz  ", "tip": " 2 ", "odds": " 1.75 " } ],
+    [ { "teamA": " Kenya Police   ", "teamB": " Gor Mahia  ", "tip": " OVER 1.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Maccabi Haifa Fc  ", "teamB": " Maccabi Tel Aviv Fc  ", "tip": " 2 ", "odds": " 1.90 " },
+      { "teamA": " Leicester City U21   ", "teamB": "  Chelsea U21  ", "tip": " 2 ", "odds": " 1.75 " } ],
     
     "odds5": 
-    [ { "teamA": " Arsenal  ", "teamB": " Man Utd  ", "tip": " OVER 2.5 ", "odds": " 1.50 " }, 
-      { "teamA": " Besiktas  ", "teamB": " Rizespor ", "tip": " OVER 2.5 ", "odds": " 1.55 " },
-      { "teamA": " As Pikine   ", "teamB": "  Us Goree ", "tip": " DRAW ", "odds": " 2.65 " },
-      { "teamA": " Union Berlin ", "teamB": " Hoffenheim ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
+    [ { "teamA": " Mardin 1969 Spor  ", "teamB": " Pendikspor ", "tip": " OVER 1.5 ", "odds": " 1.30 " }, 
+      { "teamA": " Trabzonspor U19  ", "teamB": " Kocaelispor U19 ", "tip": " OVER 2.5 ", "odds": " 1.55 " },
+      { "teamA": " Trabzonspor    ", "teamB": "  Kocaelispor ", "tip": " GG ", "odds": " 1.95 " },
+      { "teamA": " Olympiakos Nicosia ", "teamB": " Pafos ", "tip": " 2 ", "odds": " 1.70 " } ],
     
     "vip1000": 
     [ { "teamA": " Schalke 04 ", "teamB": " Borussia (Mg) ", "tip": " OVER 2.5 ", "odds": " 1.70 " }, 
