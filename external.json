@@ -205,30 +205,30 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Mara Sugar  ", "teamB": "  Muranga Seal  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Saipa Fc  ", "teamB": "  Fc Fard Alborz  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Kenya Police Fc  ", "teamB": "  Gor Mahia ", "tip": "Draw", "odds": "3.50" }, 
+    [ { "teamA": " Ghazl El Mahallah  ", "teamB": "  Al Mokawloon ", "tip": "Draw", "odds": "3.50" }, 
       { "teamA": " Mara Sugar  ", "teamB": " Muranga Seal ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
-    [ { "teamA": " Trabzonspor   ", "teamB": " Kocaelispor  ", "tip": " 2 ", "odds": " 1.75 " }, 
-      { "teamA": " Cs Universitatea Craiova  ", "teamB": "  Asc Otelul Galati   ", "tip": " OVER 1.5 ", "odds": " 1.35 " } ],
+    [ { "teamA": " Sporting   ", "teamB": " Estoril  ", "tip": " 2 ", "odds": " 1.45 " }, 
+      { "teamA": " Bangkok United   ", "teamB": "  Chiangrai United   ", "tip": " OVER 2.5 ", "odds": " 1.75 " } ],
     
     "odds3": 
-    [ { "teamA": " Chelsea  ", "teamB": " Aston Villa   ", "tip": " 1 ", "odds": " 2.20 " },  
-      { "teamA": " Mumbai City   ", "teamB": "  Inter Kashi Fc ", "tip": " OVER 1.5 ", "odds": " 1.35 " } ],
+    [ { "teamA": " Konyaspor  ", "teamB": " Umraniyespor   ", "tip": " 1 ", "odds": " 1.40 " },  
+      { "teamA": " Al-zlfe  ", "teamB": "  Al-okhdood Club  ", "tip": " 1 ", "odds": " 1.55 " } ],
     
     "odds4": 
-    [ { "teamA": " Kenya Police   ", "teamB": " Gor Mahia  ", "tip": " OVER 1.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Maccabi Haifa Fc  ", "teamB": " Maccabi Tel Aviv Fc  ", "tip": " 2 ", "odds": " 1.90 " },
-      { "teamA": " Leicester City U21   ", "teamB": "  Chelsea U21  ", "tip": " 2 ", "odds": " 1.75 " } ],
+    [ { "teamA": " Inter Milan   ", "teamB": " Lazio  ", "tip": " 1 ", "odds": " 1.85 " }, 
+      { "teamA": " Al-raed Club   ", "teamB": " Al Jandal  ", "tip": " 1 ", "odds": " 1.70 " },
+      { "teamA": " Inter Milan   ", "teamB": "  Lazio  ", "tip": " 1 ", "odds": " 1.90 " } ],
     
     "odds5": 
-    [ { "teamA": " Mardin 1969 Spor  ", "teamB": " Pendikspor ", "tip": " OVER 1.5 ", "odds": " 1.30 " }, 
-      { "teamA": " Trabzonspor U19  ", "teamB": " Kocaelispor U19 ", "tip": " OVER 2.5 ", "odds": " 1.55 " },
-      { "teamA": " Trabzonspor    ", "teamB": "  Kocaelispor ", "tip": " GG ", "odds": " 1.95 " },
-      { "teamA": " Olympiakos Nicosia ", "teamB": " Pafos ", "tip": " 2 ", "odds": " 1.70 " } ],
+    [ { "teamA": " Inter Milan   ", "teamB": " Lazio ", "tip": " OVER 2.5 ", "odds": " 1.58 " }, 
+      { "teamA": " Al-raed Club  ", "teamB": " Al Jandal ", "tip": " 1 ", "odds": " 1.75 " },
+      { "teamA": " Fenerbahce    ", "teamB": "  Erzincan Futbol Yatirimlari As ", "tip": " OVER 2.5 ", "odds": " 1.40 " },
+      { "teamA": " Mansfield ", "teamB": " Leyton Orient ", "tip": " OVER 1.5 ", "odds": " 1.25 " } ],
     
     "vip1000": 
     [ { "teamA": " Schalke 04 ", "teamB": " Borussia (Mg) ", "tip": " OVER 2.5 ", "odds": " 1.70 " }, 
