@@ -241,9 +241,9 @@
       { "teamA": " Saipa Fc  ", "teamB": "  Fc Fard Alborz  ", "tip": "  DRAW ", "odds": " 3.15 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
-    { "slips": [" JP#112X1X12XX121 "] },
+    { "slips": [" JP#11121XXX1XX11 "] },
     "jackpot-sportpesa-jackpot-2-slips": 
-    { "slips": [" JP#112X1X12XX121 ", " JP#1X2111121XX21 "] },
+    { "slips": [" JP#11121XXX1XX11 ", " JP#X11X1XXX1XX1X "] },
     
     "jackpot-mega-jackpot-1-slip": 
     { "slips": [" Mjp#X1211212x22xx211x "] },
