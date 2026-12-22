@@ -163,10 +163,10 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " Romania, Superliga ",
-    "time": " Today 9:00 EAT ",
-    "teamA": " Trabzonspor  ",
-    "teamB": " Kocaelispor ",
+    "league": " Portugal, Liga Portugal ",
+    "time": " Today 21:45 EAT ",
+    "teamA": " Braga  ",
+    "teamB": " Academico De Viseu Fc ",
     "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
   
@@ -231,14 +231,14 @@
       { "teamA": " Mansfield ", "teamB": " Leyton Orient ", "tip": " OVER 1.5 ", "odds": " 1.25 " } ],
     
     "vip1000": 
-    [ { "teamA": " Schalke 04 ", "teamB": " Borussia (Mg) ", "tip": " OVER 2.5 ", "odds": " 1.70 " }, 
-      { "teamA": " Genoa    ", "teamB": " Udinese ", "tip": " OVER 1.5  ", "odds": " 1.58 " }, 
-      { "teamA": " Union Saint-gilloise  ", "teamB": " Club Brugge  ", "tip": " GG ", "odds": " 1.55 " }, 
-      { "teamA": " Us Ouakam  ", "teamB": "  Stade De Mbour  ", "tip": " DRAW  ", "odds": " 2.95 " }, 
-      { "teamA": " Union Berlin ", "teamB": "  Hoffenheim   ", "tip": " OVER 2.5 ", "odds": " 1.50 " }, 
-      { "teamA": " Deportivo A Coruna   ", "teamB": " Real Madrid  ", "tip": " OVER 2.5  ", "odds": " 1.46 " }, 
-      { "teamA": " Besiktas   ", "teamB": " Rizespor ", "tip": " GG  ", "odds": " 1.70 " }, 
-      { "teamA": " Arsenal ", "teamB": "  Man Utd  ", "tip": "  OVER 2.5 ", "odds": " 1.58 " } ],
+    [ { "teamA": " Sporting ", "teamB": "Estoril ", "tip": " OVER 2.5 ", "odds": " 1.40 " }, 
+      { "teamA": " Al-zlfe   ", "teamB": " Al-okhdood Club  ", "tip": " 1  ", "odds": " 1.58 " }, 
+      { "teamA": " Mansfield ", "teamB": " Leyton Orient   ", "tip": " OVER 1.5 ", "odds": " 1.25 " }, 
+      { "teamA": " Fenerbahce  ", "teamB": "  Erzincan Futbol Yatirimlari As  ", "tip": " OVER 2.5  ", "odds": " 1.45 " }, 
+      { "teamA": " Al-raed Club ", "teamB": "  Al Jandal   ", "tip": " 1 ", "odds": " 1.70 " }, 
+      { "teamA": " Inter Milan  ", "teamB": " Lazio  ", "tip": " OVER 2.5  ", "odds": " 1.60 " }, 
+      { "teamA": " Barnet   ", "teamB": " Leicester ", "tip": " OVER 2.5  ", "odds": " 1.55 " }, 
+      { "teamA": " Saipa Fc  ", "teamB": "  Fc Fard Alborz  ", "tip": "  DRAW ", "odds": " 3.15 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP#112X1X12XX121 "] },
