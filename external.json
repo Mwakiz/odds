@@ -205,19 +205,19 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Saipa Fc  ", "teamB": "  Fc Fard Alborz  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Mes Shahr-e Babak   ", "teamB": "  Esteghlal Khuzestan Fc  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Ghazl El Mahallah  ", "teamB": "  Al Mokawloon ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Saipa Fc ", "teamB": " Fc Fard Alborz ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " Mes Shahr-e Babak   ", "teamB": "  Esteghlal Khuzestan Fc ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Ittihad Kalba ", "teamB": " Baniyas Club  ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
-    [ { "teamA": " Sporting   ", "teamB": " Estoril  ", "tip": " 2 ", "odds": " 1.45 " }, 
-      { "teamA": " Bangkok United   ", "teamB": "  Chiangrai United   ", "tip": " OVER 2.5 ", "odds": " 1.75 " } ],
+    [ { "teamA": " Smouha Sc  ", "teamB": " Pyramids Fc   ", "tip": " 2 ", "odds": " 1.55 " }, 
+      { "teamA": " Erzurumspor   ", "teamB": "  Antalyaspor   ", "tip": " OVER 2.5 ", "odds": " 1.35 " } ],
     
     "odds3": 
-    [ { "teamA": " Konyaspor  ", "teamB": " Umraniyespor   ", "tip": " 1 ", "odds": " 1.40 " },  
-      { "teamA": " Al-zlfe  ", "teamB": "  Al-okhdood Club  ", "tip": " 1 ", "odds": " 1.55 " } ],
+    [ { "teamA": " Aris Thessaloniki  ", "teamB": " Niki Volou   ", "tip": " OVER 2.5 ", "odds": " 1.65 " },  
+      { "teamA": " Cd Tondela ", "teamB": " Sl Benfica B   ", "tip": " OVER 2.5 ", "odds": " 1.85 " } ],
     
     "odds4": 
     [ { "teamA": " Inter Milan   ", "teamB": " Lazio  ", "tip": " 1 ", "odds": " 1.85 " }, 
