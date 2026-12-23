@@ -220,15 +220,15 @@
       { "teamA": " Cd Tondela ", "teamB": " Sl Benfica B   ", "tip": " OVER 2.5 ", "odds": " 1.85 " } ],
     
     "odds4": 
-    [ { "teamA": " Inter Milan   ", "teamB": " Lazio  ", "tip": " 1 ", "odds": " 1.85 " }, 
-      { "teamA": " Al-raed Club   ", "teamB": " Al Jandal  ", "tip": " 1 ", "odds": " 1.70 " },
-      { "teamA": " Inter Milan   ", "teamB": "  Lazio  ", "tip": " 1 ", "odds": " 1.90 " } ],
+    [ { "teamA": " Hajer  ", "teamB": " Damac Fc   ", "tip": " 2 ", "odds": " 2.15 " }, 
+      { "teamA": " Al-ahli Saudi Fc   ", "teamB": " Al-nassr Fc ", "tip": " OVER 2.5 ", "odds": " 1.50 " },
+      { "teamA": " Olympiacos   ", "teamB": "  Aek Athens  ", "tip": " 1 ", "odds": " 1.90 " } ],
     
     "odds5": 
-    [ { "teamA": " Inter Milan   ", "teamB": " Lazio ", "tip": " OVER 2.5 ", "odds": " 1.58 " }, 
-      { "teamA": " Al-raed Club  ", "teamB": " Al Jandal ", "tip": " 1 ", "odds": " 1.75 " },
-      { "teamA": " Fenerbahce    ", "teamB": "  Erzincan Futbol Yatirimlari As ", "tip": " OVER 2.5 ", "odds": " 1.40 " },
-      { "teamA": " Mansfield ", "teamB": " Leyton Orient ", "tip": " OVER 1.5 ", "odds": " 1.25 " } ],
+    [ { "teamA": " Hajer  ", "teamB": " Damac Fc  ", "tip": " 2 ", "odds": " 2.18 " }, 
+      { "teamA": " Smouha Sc   ", "teamB": " Pyramids Fc ", "tip": " HT1 - 2 ", "odds": " 2.50 " },
+      { "teamA": " Ofi Crete   ", "teamB": "  Asteras Tripolis  ", "tip": " 1 ", "odds": " 2.20 " },
+      { "teamA": " Fatih Karagumruk ", "teamB": " Rizespor ", "tip": " GG ", "odds": " 1.65 " } ],
     
     "vip1000": 
     [ { "teamA": " Sporting ", "teamB": "Estoril ", "tip": " OVER 2.5 ", "odds": " 1.40 " }, 
