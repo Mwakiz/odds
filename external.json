@@ -226,7 +226,7 @@
     
     "odds5": 
     [ { "teamA": " Petrojet Fc  ", "teamB": "  Future Fc  ", "tip": " DRAW ", "odds": " 3.18 " }, 
-      { "teamA": " Kuwait Sc  ", "teamB": "  Al Fehaheel ", "tip": " OVER 2.5 ", "odds": " 1.50 " },
+      { "teamA": " Kuwait Sc  ", "teamB": "  Al Fehaheel ", "tip": " 1 ", "odds": " 1.50 " },
       { "teamA": " Trabzonspor   ", "teamB": "  Sebat Genclik Spor  ", "tip": " OVER 2.5 ", "odds": " 1.45 " },
       { "teamA": " Ankara Keciorengucu ", "teamB": " Kocaelispor ", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
     
@@ -235,7 +235,6 @@
       { "teamA": " Raja Casablanca    ", "teamB": " Wydad Ac ", "tip": " UNDER 2.5  ", "odds": " 1.59 " }, 
       { "teamA": " Goztepe Izmir ", "teamB": " ACorum   ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
       { "teamA": " Trabzonspor   ", "teamB": " Sebat Genclik Spor  ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Kuwait Sc ", "teamB": " Al Fehaheel  ", "tip": " OVER 2.5  ", "odds": " 1.50 " }, 
       { "teamA": " Olympique De Beja    ", "teamB": " Sfaxien ", "tip": " 2  ", "odds": " 2.15 " }, 
       { "teamA": " Sharjah Fc   ", "teamB": " Al Ain Fc  ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
       { "teamA": " Ceramica Cleopatra  ", "teamB": " Al Ahly Sc ", "tip": " 2 ", "odds": " 1.89 " }, 
