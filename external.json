@@ -163,10 +163,10 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " Portugal, Liga Portugal ",
-    "time": " Today 21:45 EAT ",
-    "teamA": " Braga  ",
-    "teamB": " Academico De Viseu Fc ",
+    "league": " Turkiye, Turkiye Kupasi ",
+    "time": " Today 5:00 EAT ",
+    "teamA": " Goztepe Izmir  ",
+    "teamB": " Corum ",
     "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
   
@@ -205,24 +205,24 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Mes Shahr-e Babak   ", "teamB": "  Esteghlal Khuzestan Fc  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Zob Ahan Isfahan Fc  ", "teamB": "  Kheybar Khorramabad  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Mes Shahr-e Babak   ", "teamB": "  Esteghlal Khuzestan Fc ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Ittihad Kalba ", "teamB": " Baniyas Club  ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " Al Ittihad Alex  ", "teamB": " Zed ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Ismaily Sc  ", "teamB": " Team Fc Cairo  ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
-    [ { "teamA": " Smouha Sc  ", "teamB": " Pyramids Fc   ", "tip": " 2 ", "odds": " 1.55 " }, 
-      { "teamA": " Erzurumspor   ", "teamB": "  Antalyaspor   ", "tip": " OVER 2.5 ", "odds": " 1.35 " } ],
+    [ { "teamA": " Kuwait Sc ", "teamB": " Al Fehaheel   ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Trabzonspor   ", "teamB": "  Sebat Genclik Spor   ", "tip": " OVER 2.5 ", "odds": " 1.45 " } ],
     
     "odds3": 
-    [ { "teamA": " Aris Thessaloniki  ", "teamB": " Niki Volou   ", "tip": " OVER 2.5 ", "odds": " 1.65 " },  
-      { "teamA": " Cd Tondela ", "teamB": " Sl Benfica B   ", "tip": " OVER 2.5 ", "odds": " 1.85 " } ],
+    [ { "teamA": " Ceramica Cleopatra ", "teamB": " Al Ahly Sc    ", "tip": " 2 ", "odds": " 1.83 " },  
+      { "teamA": " Ankara Keciorengucu ", "teamB": " Kocaelispor  ", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
     
     "odds4": 
-    [ { "teamA": " Hajer  ", "teamB": " Damac Fc   ", "tip": " 2 ", "odds": " 2.15 " }, 
-      { "teamA": " Al-ahli Saudi Fc   ", "teamB": " Al-nassr Fc ", "tip": " OVER 2.5 ", "odds": " 1.50 " },
-      { "teamA": " Olympiacos   ", "teamB": "  Aek Athens  ", "tip": " 1 ", "odds": " 1.90 " } ],
+    [ { "teamA": " Ceramica Cleopatra  ", "teamB": " Al Ahly Sc    ", "tip": " OVER 1.5 ", "odds": " 1.35 " }, 
+      { "teamA": " Goztepe Izmir   ", "teamB": " Corum ", "tip": " OVER 2.5 ", "odds": " 1.57 " },
+      { "teamA": " Raja Casablanca  ", "teamB": "  Wydad Ac  ", "tip": " UNDER 1.5 ", "odds": " 1.55 " } ],
     
     "odds5": 
     [ { "teamA": " Hajer  ", "teamB": " Damac Fc  ", "tip": " 2 ", "odds": " 2.18 " }, 
