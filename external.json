@@ -225,10 +225,10 @@
       { "teamA": " Raja Casablanca  ", "teamB": "  Wydad Ac  ", "tip": " UNDER 1.5 ", "odds": " 1.55 " } ],
     
     "odds5": 
-    [ { "teamA": " Hajer  ", "teamB": " Damac Fc  ", "tip": " 2 ", "odds": " 2.18 " }, 
-      { "teamA": " Smouha Sc   ", "teamB": " Pyramids Fc ", "tip": " HT1 - 2 ", "odds": " 2.50 " },
-      { "teamA": " Ofi Crete   ", "teamB": "  Asteras Tripolis  ", "tip": " 1 ", "odds": " 2.20 " },
-      { "teamA": " Fatih Karagumruk ", "teamB": " Rizespor ", "tip": " GG ", "odds": " 1.65 " } ],
+    [ { "teamA": " Petrojet Fc  ", "teamB": "  Future Fc  ", "tip": " DRAW ", "odds": " 3.18 " }, 
+      { "teamA": " Kuwait Sc  ", "teamB": "  Al Fehaheel ", "tip": " OVER 2.5 ", "odds": " 1.50 " },
+      { "teamA": " Trabzonspor   ", "teamB": "  Sebat Genclik Spor  ", "tip": " OVER 2.5 ", "odds": " 1.45 " },
+      { "teamA": " Ankara Keciorengucu ", "teamB": " Kocaelispor ", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
     
     "vip1000": 
     [ { "teamA": " Ankara Keciorengucu   ", "teamB": " Kocaelispor ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
