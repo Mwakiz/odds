@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Zob Ahan Isfahan Fc  ", "teamB": "  Kheybar Khorramabad  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Al Zawraa  ", "teamB": "  Al Karma  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Al Ittihad Alex  ", "teamB": " Zed ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Ismaily Sc  ", "teamB": " Team Fc Cairo  ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " El Sekka El Hadid ", "teamB": " Pharco Fc  ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Al Zawraa   ", "teamB": " Al Karma ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
     [ { "teamA": " Kuwait Sc ", "teamB": " Al Fehaheel   ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
