@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Al Zawraa  ", "teamB": "  Al Karma  ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Roan United  ", "teamB": "  Red Arrows  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " El Sekka El Hadid ", "teamB": " Pharco Fc  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Al Zawraa   ", "teamB": " Al Karma ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " Al Naft Maysan  ", "teamB": " Al-gharraf Sc ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Sheger Ketema  ", "teamB": " Welwalo Adigrat ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
     [ { "teamA": " Fulham ", "teamB": " Brighton   ", "tip": " OVER 1.5 ", "odds": " 1.35 " }, 
@@ -225,21 +225,22 @@
       { "teamA": " Barnet  ", "teamB": "  Colchester  ", "tip": " OVER 2.5 ", "odds": " 1.75 " } ],
     
     "odds5": 
-    [ { "teamA": " Petrojet Fc  ", "teamB": "  Future Fc  ", "tip": " DRAW ", "odds": " 3.18 " }, 
-      { "teamA": " Kuwait Sc  ", "teamB": "  Al Fehaheel ", "tip": " 1 ", "odds": " 1.50 " },
-      { "teamA": " Trabzonspor   ", "teamB": "  Sebat Genclik Spor  ", "tip": " OVER 2.5 ", "odds": " 1.45 " },
-      { "teamA": " Ankara Keciorengucu ", "teamB": " Kocaelispor ", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
+    [ { "teamA": " Southend ", "teamB": "  Hornchurch  ", "tip": " OVER 2.5 ", "odds": " 1.58 " }, 
+      { "teamA": " Newcastle  ", "teamB": "  Man City ", "tip": " GG ", "odds": " 1.58 " },
+      { "teamA": " Barnet   ", "teamB": "  Colchester  ", "tip": " 1 ", "odds": " 1.55 " },
+      { "teamA": " Kilmarnock Fc ", "teamB": " Glasgow Rangers ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
     
     "vip1000": 
-    [ { "teamA": " Ankara Keciorengucu   ", "teamB": " Kocaelispor ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
-      { "teamA": " Raja Casablanca    ", "teamB": " Wydad Ac ", "tip": " UNDER 2.5  ", "odds": " 1.59 " }, 
-      { "teamA": " Goztepe Izmir ", "teamB": " ACorum   ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Trabzonspor   ", "teamB": " Sebat Genclik Spor  ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Olympique De Beja    ", "teamB": " Sfaxien ", "tip": " 2  ", "odds": " 2.15 " }, 
-      { "teamA": " Sharjah Fc   ", "teamB": " Al Ain Fc  ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
-      { "teamA": " Ceramica Cleopatra  ", "teamB": " Al Ahly Sc ", "tip": " 2 ", "odds": " 1.89 " }, 
-      { "teamA": " Zob Ahan Isfahan Fc   ", "teamB": " Kheybar Khorramabad Fc ", "tip": " DRAW ", "odds": " 3.15 " }, 
-      { "teamA": " Al Ittihad Alex  ", "teamB": "  Zed Fc ", "tip": "  DRAW ", "odds": " 3.15 " } ],
+    [ { "teamA": " Barnet  ", "teamB": " Colchester ", "tip": " 1 ", "odds": " 1.55 " }, 
+      { "teamA": " Kilmarnock Fc    ", "teamB": " Glasgow Rangers ", "tip": " OVER 2.5  ", "odds": " 1.59 " }, 
+      { "teamA": " Roan United  ", "teamB": " Red Arrows   ", "tip": " DRAW ", "odds": " 2.97 " }, 
+      { "teamA": " Southend    ", "teamB": " Hornchurch ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Newcastle ", "teamB": " Man City   ", "tip": " GG ", "odds": " 1.65 " }, 
+      { "teamA": " Hull City    ", "teamB": " Liverpool ", "tip": " GG ", "odds": " 1.65 " }, 
+      { "teamA": " Celtic ", "teamB": " Motherwell Fc ", "tip": " OVER 2.5 ", "odds": " 1.39 " }, 
+      { "teamA": " Everton   ", "teamB": " Sunderland ", "tip": " 1 ", "odds": " 2.15 " }, 
+      { "teamA": " Tottenham  ", "teamB": " Bournemouth ", "tip": " 2 ", "odds": " 2.55 " }, 
+      { "teamA": " Ipswich   ", "teamB": "  Brentford ", "tip": "  2 ", "odds": " 1.75 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP#11121XXX1XX11 "] },
@@ -290,7 +291,7 @@
         ],
         
         "LONGBET PLAN": [ 
-           { "country": "france", "teamA": " Paderborn ", "teamB": " Elversberg ", "prediction": " OVER 3.5 ", "score": " 1-4 ", "odds": " 2.15 ", "result": "WON" },
+           { "country": "france", "teamA": " Southend Vs. Hornchurch ", "teamB": " Elversberg ", "prediction": " OVER 3.5 ", "score": " 1-4 ", "odds": " 2.15 ", "result": "WON" },
            { "country": "france", "teamA": " Levante ", "teamB": " Alaves ", "prediction": " OVER 3.5 ", "score": " 3-3 ", "odds": " 2.55 ", "result": "WON" },
            { "country": "france", "teamA": " Hlm ", "teamB": " As Pikine  ", "prediction": " GG ", "score": " 1-2 ", "odds": " 1.70 ", "result": "WON" },
            { "country": "spain", "teamA": " Migori Youth ", "teamB": " Muranga Seal  ", "prediction": " OVER 1.5 ", "score": " 2-0 ", "odds": " 1.45 ", "result": "WON" }
