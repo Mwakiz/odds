@@ -208,7 +208,7 @@
     "draw1": [ { "teamA": " Al Mokawloon  ", "teamB": "  Abo Qair Semads ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Enyimba  ", "teamB": " Kwara United ", "tip": "Draw", "odds": "3.50" }, 
+    [ { "teamA": " El Gouna ", "teamB": " Ghazl El Mahallah ", "tip": "Draw", "odds": "3.50" }, 
       { "teamA": " Musanze  ", "teamB": " Bugesera Fc ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
@@ -225,22 +225,22 @@
       { "teamA": " Carlisle  ", "teamB": "  Hartlepool  ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
     
     "odds5": 
-    [ { "teamA": " Southend ", "teamB": "  Hornchurch  ", "tip": " OVER 2.5 ", "odds": " 1.58 " }, 
-      { "teamA": " Newcastle  ", "teamB": "  Man City ", "tip": " GG ", "odds": " 1.58 " },
-      { "teamA": " Barnet   ", "teamB": "  Colchester  ", "tip": " 1 ", "odds": " 1.55 " },
-      { "teamA": " Kilmarnock Fc ", "teamB": " Glasgow Rangers ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
+    [ { "teamA": " Fylde ", "teamB": "  Gateshead  ", "tip": " OVER 2.5 ", "odds": " 1.48 " }, 
+      { "teamA": " Al-tai  ", "teamB": "  Al Jeel ", "tip": " 1 ", "odds": " 2.18 " },
+      { "teamA": " El Gouna   ", "teamB": "  Ghazl El Mahallah   ", "tip": " DRAW ", "odds": " 2.89 " },
+      { "teamA": " Sutton ", "teamB": " Southend ", "tip": " 2 ", "odds": " 1.95 " } ],
     
     "vip1000": 
-    [ { "teamA": " Barnet  ", "teamB": " Colchester ", "tip": " 1 ", "odds": " 1.55 " }, 
-      { "teamA": " Kilmarnock Fc    ", "teamB": " Glasgow Rangers ", "tip": " OVER 2.5  ", "odds": " 1.59 " }, 
-      { "teamA": " Roan United  ", "teamB": " Red Arrows   ", "tip": " DRAW ", "odds": " 2.97 " }, 
-      { "teamA": " Southend    ", "teamB": " Hornchurch ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
-      { "teamA": " Newcastle ", "teamB": " Man City   ", "tip": " GG ", "odds": " 1.65 " }, 
-      { "teamA": " Hull City    ", "teamB": " Liverpool ", "tip": " GG ", "odds": " 1.65 " }, 
-      { "teamA": " Celtic ", "teamB": " Motherwell Fc ", "tip": " OVER 2.5 ", "odds": " 1.39 " }, 
-      { "teamA": " Everton   ", "teamB": " Sunderland ", "tip": " 1 ", "odds": " 2.15 " }, 
-      { "teamA": " Tottenham  ", "teamB": " Bournemouth ", "tip": " 2 ", "odds": " 2.55 " }, 
-      { "teamA": " Ipswich   ", "teamB": "  Brentford ", "tip": "  2 ", "odds": " 1.75 " } ],
+    [ { "teamA": " Fc Porto  ", "teamB": " Nacional ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
+      { "teamA": " Chichester   ", "teamB": " Gosport ", "tip": " 2  ", "odds": " 1.79 " }, 
+      { "teamA": " Maritimo Madeira ", "teamB": " Braga  ", "tip": " OVER 2.5 ", "odds": " 1.97 " }, 
+      { "teamA": " Carlisle    ", "teamB": " Hartlepool ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Fylde ", "teamB": " Gateshead  ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
+      { "teamA": " Hornchurch   ", "teamB": " Boreham ", "tip": " 2 ", "odds": " 1.65 " }, 
+      { "teamA": " Woking ", "teamB": " Yeovil", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Al-tai  ", "teamB": " Al Jeel  ", "tip": " 1 ", "odds": " 2.15 " }, 
+      { "teamA": " El Gouna  ", "teamB": " Ghazl El Mahallah ", "tip": " DRAW ", "odds": " 3.55 " }, 
+      { "teamA": " Sutton    ", "teamB": "  Southend ", "tip": "  2 ", "odds": " 1.96 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP#11121XXX1XX11 "] },
