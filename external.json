@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " El Bayadh ", "teamB": "  Es Mostaganem ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Zed ", "teamB": "  Smouha Sc ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
     [ { "teamA": " Wadi Degla Sc ", "teamB": " Asyut Petroleum ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Kheybar Khorramabad  ", "teamB": " Esteghlal ", "tip": "Draw", "odds": "3.65" } ],
+      { "teamA": " Future  ", "teamB": " Al Masry Club ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
     [ { "teamA": " Tottenham  ", "teamB": " Brighton   ", "tip": " GG ", "odds": " 1.69 " }, 
@@ -234,7 +234,7 @@
     [ { "teamA": " Al-okhdood Club ", "teamB": " Al-orobah  ", "tip": " GG ", "odds": " 1.75 " }, 
       { "teamA": " Al Bukiryah   ", "teamB": " Al-najma ", "tip": " OVER 2.5   ", "odds": " 1.79 " }, 
       { "teamA": " Al-wehda  ", "teamB": " Jeddah Club  ", "tip": " OVER 2.5 ", "odds": " 1.57 " }, 
-      { "teamA": " Cr Temouchent   ", "teamB": " Usm Alger  ", "tip": " O2", "odds": " 2.35 " }, 
+      { "teamA": " Cr Temouchent   ", "teamB": " Usm Alger  ", "tip": " 2", "odds": " 2.35 " }, 
       { "teamA": " Benfica ", "teamB": " Sporting  ", "tip": " GG", "odds": " 1.75 " }, 
       { "teamA": " Watford   ", "teamB": " Wolves ", "tip": " OVER 2.5 ", "odds": " 1.75 " }, 
       { "teamA": " Middlesbrough  ", "teamB": " Bolton ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
