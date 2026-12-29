@@ -163,9 +163,9 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " Portugal, Liga Portugal ",
-    "time": " Today 9:00 EAT ",
-    "teamA": " Maritimo Madeira  ",
+    "league": " England, League One ",
+    "time": " Today 23:00 EAT ",
+    "teamA": " Reading Vs Peterborough  ",
     "teamB": " Braga ",
     "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Al Mokawloon  ", "teamB": "  Abo Qair Semads ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " El Bayadh ", "teamB": "  Es Mostaganem ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " El Gouna ", "teamB": " Ghazl El Mahallah ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Musanze  ", "teamB": " Bugesera Fc ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " Wadi Degla Sc ", "teamB": " Asyut Petroleum ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Kheybar Khorramabad  ", "teamB": " Esteghlal ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
     [ { "teamA": " Fc Porto  ", "teamB": " Nacional   ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
