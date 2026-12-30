@@ -163,10 +163,10 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " England, League One ",
-    "time": " Today 23:00 EAT ",
-    "teamA": " Reading ",
-    "teamB": " Peterborough ",
+    "league": " England, Premier League ",
+    "time": " Today 23:15 EAT ",
+    "teamA": " Ipswich  ",
+    "teamB": " Chelsea ",
     "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
   
@@ -205,19 +205,19 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Zed ", "teamB": "  Smouha Sc ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Mufulira Wanderers  ", "teamB": "  Red Arrows ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Wadi Degla Sc ", "teamB": " Asyut Petroleum ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Future  ", "teamB": " Al Masry Club ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " Al Minaa  ", "teamB": " Al Shorta ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Al Naft   ", "teamB": " Al Zawraa ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
-    [ { "teamA": " Tottenham  ", "teamB": " Brighton   ", "tip": " GG ", "odds": " 1.69 " }, 
-      { "teamA": " Benfica   ", "teamB": "  Sporting  ", "tip": " GG ", "odds": " 1.65 " } ],
+    [ { "teamA": " Ipswich  ", "teamB": " Chelsea   ", "tip": " OVER 2.5 ", "odds": " 1.89 " }, 
+      { "teamA": " Fulham   ", "teamB": "  Arsenal  ", "tip": " OVER 1.5 ", "odds": " 1.35 " } ],
     
     "odds3": 
-    [ { "teamA": " Watford  ", "teamB": " Wolves  ", "tip": " OVER 2.5  ", "odds": " 1.75 " },  
-      { "teamA": " Middlesbrough ", "teamB": " Bolton  ", "tip": " 1 ", "odds": " 1.55 " } ],
+    [ { "teamA": " Man Utd ", "teamB": " Sunderland  ", "tip": " OVER 2.5  ", "odds": " 1.75 " },  
+      { "teamA": " Dundee United  ", "teamB": " Celtic  ", "tip": " 2 ", "odds": " 1.55 " } ],
     
     "odds4": 
     [ { "teamA": " Middlesbrough  ", "teamB": " Bolton   ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
