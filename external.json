@@ -205,11 +205,11 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Mufulira Wanderers  ", "teamB": "  Red Arrows ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Al Karkh  ", "teamB": "  Zakho ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Al Minaa  ", "teamB": " Al Shorta ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Al Naft   ", "teamB": " Al Zawraa ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " Duhok   ", "teamB": " Al Kahrabaa Sc ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Zamalek  ", "teamB": " Enppi Club ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
     [ { "teamA": " Al-ittihad Fc  ", "teamB": " Al-taawoun  ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
