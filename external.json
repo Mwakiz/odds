@@ -231,12 +231,13 @@
       { "teamA": " Arsenal  ", "teamB": "  Ipswich ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
     
     "vip1000": 
-    [ { "teamA": " Norwich  ", "teamB": " Lincoln City  ", "tip": " 1  ", "odds": " 1.65 " }, 
-      { "teamA": " Al-nassr Fc  ", "teamB": " Al Hilal Sfc  ", "tip": " OVER 2.5   ", "odds": " 1.55 " }, 
-      { "teamA": " Neom Sc ", "teamB": " Al-ahli Saudi Fc  ", "tip": " 2 ", "odds": " 2.33 " }, 
-      { "teamA": " Bristol City   ", "teamB": " West Ham   ", "tip": " OVER 2.5 ", "odds": " 1.90 " }, 
-      { "teamA": " Birmingham  ", "teamB": " Portsmouth  ", "tip": " OVER 2.5 ", "odds": " 2.15 " }, 
-      { "teamA": " Grimsby Town   ", "teamB": "  Tranmere ", "tip": "  OVER 2.5 ", "odds": " 1.60 " } ],
+    [ { "teamA": " Al Draih ", "teamB": " Al-shabab Fc (Sa)   ", "tip": " 2  ", "odds": " 2.25 " }, 
+      { "teamA": " Al Markhiya  ", "teamB": " Al-khor Sc  ", "tip": " 1   ", "odds": " 2.15 " }, 
+      { "teamA": " Acf Fiorentina ", "teamB": " Lazio  ", "tip": " 2 ", "odds": " 2.33 " }, 
+      { "teamA": " Monaco   ", "teamB": " Nice   ", "tip": " OVER 1.5 ", "odds": " 1.30 " }, 
+      { "teamA": " Bournemouth ", "teamB": " Aston Villa   ", "tip": " 1 ", "odds": " 2.25 " }, 
+      { "teamA": " Falkirk Fc ", "teamB": " Hibernian Fc   ", "tip": "  OVER 2.5 ", "odds": " 1.85 " }, 
+      { "teamA": " Toulouse    ", "teamB": "  Angers ", "tip": "  OVER 2.5 ", "odds": " 1.70 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
     { "slips": [" JP#11121XXX1XX11 "] },
