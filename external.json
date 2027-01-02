@@ -163,10 +163,10 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " Championship ",
-    "time": " Today 6:00 EAT ",
-    "teamA": " Wrexham  ",
-    "teamB": " Bolton ",
+    "league": " England, Premier League ",
+    "time": " Today 3:30 EAT ",
+    "teamA": " Brighton  ",
+    "teamB": " Man Utd ",
     "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
   
@@ -205,30 +205,30 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Ghaz Al-shamal Sc  ", "teamB": "  Diyala Fc ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Metlaoui  ", "teamB": "  A Sakiet Edayer ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Coastal Union  ", "teamB": " Mbeya City FC  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Ghaz Al-shamal Sc  ", "teamB": " Diyala Fc ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " Metlaoui  ", "teamB": " A Sakiet Edayer ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Widad Sp. Tamara  ", "teamB": " Difaa Hassani ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
-    [ { "teamA": " Wrexham   ", "teamB": " Bolton  ", "tip": " OVER 2.5 ", "odds": " 2.25 " }, 
-      { "teamA": " Neom Sc  ", "teamB": "  Al-ahli Saudi Fc  ", "tip": " OVER 2.5 ", "odds": " 1.85 " } ],
+    [ { "teamA": " Brighton   ", "teamB": " Man Utd  ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Toulouse  ", "teamB": "  Angers  ", "tip": " OVER 2.5 ", "odds": " 1.85 " } ],
     
     "odds3": 
-    [ { "teamA": " Leeds ", "teamB": " Everton  ", "tip": " OVER 1.5  ", "odds": " 1.55 " },  
-      { "teamA": " Wimbledon  ", "teamB": " Peterborough  ", "tip": " OVER 2.5 ", "odds": " 1.75 " } ],
+    [ { "teamA": " Falkirk Fc ", "teamB": " Hibernian Fc  ", "tip": " OVER 2.5  ", "odds": " 1.85 " },  
+      { "teamA": " Bournemouth  ", "teamB": " Aston Villa  ", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
     
     "odds4": 
-    [ { "teamA": " Sheffield Wed  ", "teamB": " Huddersfield  ", "tip": " GG ", "odds": " 1.65 " }, 
-      { "teamA": " Al-nassr  ", "teamB": " Al Hilal Sfc ", "tip": " OVER 2.5 ", "odds": " 1.55 " },
-      { "teamA": " Bangladesh Police Fc   ", "teamB": "  Bashundhara Kings ", "tip": " 2 ", "odds": " 2.25 " } ],
+    [ { "teamA": " Fylde  ", "teamB": " Boreham  ", "tip": " OVER 2.5 ", "odds": " 1.45 " }, 
+      { "teamA": " Worthing  ", "teamB": " Kidderminster ", "tip": " OVER 2.5 ", "odds": " 1.55 " },
+      { "teamA": " Acf Fiorentina   ", "teamB": "  Lazio ", "tip": " 2 ", "odds": " 2.25 " } ],
     
     "odds5": 
-    [ { "teamA": " Neom Sc ", "teamB": " Al-ahli Saudi Fc  ", "tip": " 2 ", "odds": " 2.35 " }, 
-      { "teamA": " Bristol City ", "teamB": "  West Ham ", "tip": " OVER 2.5 ", "odds": " 1.95 " },
-      { "teamA": " Birmingham  ", "teamB": "  Portsmouth   ", "tip": " OVER 1.5 ", "odds": " 2.19 " },
-      { "teamA": " Grimsby Town  ", "teamB": "  Tranmere ", "tip": " OVER 2.5 ", "odds": " 1.65 " } ],
+    [ { "teamA": " Crusaders Fc  ", "teamB": " Linfield Fc  ", "tip": " 2 ", "odds": " 1.35 " }, 
+      { "teamA": " Brighton ", "teamB": "   Man Utd ", "tip": " GG ", "odds": " 1.55 " },
+      { "teamA": " Sporting  ", "teamB": "  Santa Clara   ", "tip": " OVER 2.5 ", "odds": " 1.69 " },
+      { "teamA": " Arsenal  ", "teamB": "  Ipswich ", "tip": " OVER 2.5 ", "odds": " 1.55 " } ],
     
     "vip1000": 
     [ { "teamA": " Norwich  ", "teamB": " Lincoln City  ", "tip": " 1  ", "odds": " 1.65 " }, 
