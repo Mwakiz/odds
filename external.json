@@ -244,9 +244,9 @@
     { "slips": [" JP#11121XXX1XX11 ", " JP#X11X1XXX1XX1X "] },
     
     "jackpot-mega-jackpot-1-slip": 
-    { "slips": [" JP#11XX121X2112X1X21 "] },
+    { "slips": [" MJP#21121X2121X211111 "] },
     "jackpot-mega-jackpot-2-slips": 
-    { "slips": [" JP#11XX121X2112X1X21 ", " Mjp#1X12X2X12X1X21122 "] }
+    { "slips": [" MJp#2X121X2111X1X121X ", " MJP#2X221X2121X1X111X "] }
     
   },
   
